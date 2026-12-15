@@ -1,6 +1,10 @@
+# Português (Brasil) / English /  Español
 
-# linux-Noctiluca
+# PT-BR
+--------------------------------------------------------------
 
+## <p align="center">linux-Noctiluca
+  
 <p align="center">
   <strong>Um tema completo para Sway Linux</strong>
   <br>
@@ -93,6 +97,9 @@ A junção de todas essas referências, cada uma contribuindo de uma maneira dif
 <p align="center">
   <!-- ADICIONE AQUI O PREVIEW -->
   <img src="Captura/2026-12-15T14:24:01,640529485-03:00.png" width="100%" alt="SDDM">
+    <img src="Captura/br2.png" width="100%" alt="SDDM">
+
+
 </p>
 
 ---
@@ -436,9 +443,914 @@ linux-Noctiluca/
 ```
 
 ---
-
 <p align="center">
   <strong>linux-Noctiluca</strong>
   <br>
   <sub>Obrigado por conferir o projeto!</sub>
 </p>
+
+
+
+# EN
+--------------------------------------------------------------
+
+## <p align="center">linux-Noctiluca
+
+<p align="center">
+  <strong>A complete theme for Sway Linux</strong>
+  <br>
+  <sub>Sway · Waybar · Rofi · Foot · GTK3 · GTK4 · Dunst · Swaylock · SDDM</sub>
+</p>
+
+---
+
+## About the Project
+
+Noctiluca was born from a series of inspirations that began with experiencing GTA VI. The game's colors, background music, missions, and overall atmosphere brought to mind references to Scarface, adding another layer of inspiration to the idea.
+
+This was combined with the racing atmosphere and automotive culture of + Fast & Furious 2 in particular, along with the image of a white Ferrari Testarossa.
+
+The combination of all these references, each contributing something different, eventually gave rise to Noctiluca's visual identity and the creation of this theme for Sway Linux.
+
+### What's Included
+
+- **Sway** — Window manager.
+- **Waybar** — Status bar.
+- **Rofi** — Application launcher and menus.
+- **Foot** — Terminal emulator.
+- **GTK3** — Theme for GTK3 applications.
+- **GTK4** — Theme for GTK4 applications.
+- **Dunst** — Notification daemon.
+- **Swaylock** — Screen locker.
+- **SDDM** — Login manager theme.
+
+<p align="center">
+  <strong>NOCTILUCA</strong>
+  <br>
+  <sub>A combination of references, a single identity.</sub>
+</p>
+
+---
+
+# Preview
+
+## Desktop
+
+<p align="center">
+  <!-- ADD THE MAIN PREVIEW HERE -->
+  <img src="Captura/2026-12-15T18:16:45,249467120-03:00.png" width="100%" alt="Noctiluca Desktop">
+</p>
+
+## Sway and Waybar
+  ![Preview](Captura/Barra.jpg)
+  --------------------------------------
+  
+![Preview](Captura/2026-12-15T13:53:16,188115773-03:00.png)
+
+---------------------------------------
+
+<p align="center">
+
+  <img src="Captura/Baterias.jpg" width="49%" alt="Waybar">
+
+
+</p>
+
+## ROFI
+
+<p align="center">
+  <!-- ADD THE PREVIEWS OF THE DIFFERENT VARIATIONS HERE -->
+  <img src="Captura/2026-12-15T12:32:25,833856293-03:00.png" width="100%" alt="Rofi">
+</p>
+
+## GTK3 and GTK4
+
+<p align="center">
+  <!-- ADD THE PREVIEWS HERE -->
+  <img src="Captura/2026-12-15T12:36:44,262168660-03:00.png" width="100%" alt="GTK3">
+  <img src="Captura/2026-12-15T13:33:18,419665987-03:00.png" width="100%" alt="GTK4">
+</p>
+
+## Foot, Dunst and Swaylock
+
+<p align="center">
+  <!-- ADD THE PREVIEWS HERE -->
+  <img src="Captura/2026-12-15T13:35:12,595232525-03:00.png" width="100%" alt="Foot">
+    <img src="Captura/2026-12-15T13:36:31,528663888-03:00.png" width="100%" alt="Foot">
+  <img src="Captura/2026-12-15T13:43:45,759562378-03:00.png" width="100%" alt="Dunst">
+  <img src="Captura/IMG_20261215_011520_HDR.jpg" width="100%" alt="Swaylock">
+    <img src="Captura/Imagem Não Salva 2.jpg" width="100%" alt="Swaylock">
+
+</p>
+
+## SDDM
+
+<p align="center">
+  <!-- ADD THE PREVIEW HERE -->
+  <img src="Captura/en.png" width="100%" alt="SDDM">
+    <img src="Captura/en2.png" width="100%" alt="SDDM">
+
+</p>
+
+---
+
+# Installation
+
+## 1. Clone the Repository
+
+```bash
+git clone https://github.com/DionatanFelipe/linux-Noctiluca.git
+cd linux-Noctiluca
+```
+
+## 2. Back Up Existing Configurations
+
+Before installing, it is recommended to back up your existing configurations:
+
+```bash
+mkdir -p ~/backup
+
+cp -r ~/.config/dunst ~/backup/ 2>/dev/null
+cp -r ~/.config/foot ~/backup/ 2>/dev/null
+cp -r ~/.config/rofi ~/backup/ 2>/dev/null
+cp -r ~/.config/sway ~/backup/ 2>/dev/null
+cp -r ~/.config/swaylock ~/backup/ 2>/dev/null
+cp -r ~/.config/waybar ~/backup/ 2>/dev/null
+```
+
+## 3. Sway
+
+The Sway configuration is located at `config/sway/config`.
+
+Copy it to your configuration directory:
+
+```bash
+mkdir -p ~/.config/sway
+cp config/sway/config ~/.config/sway/config
+```
+
+### Wallpaper Configuration
+
+Open the configuration file:
+
+```bash
+nano ~/.config/sway/config
+```
+
+Find the following line:
+
+```ini
+output * bg $HOME/img/wallpaper/2470594.jpg fill
+```
+
+Change the path to the location of your wallpaper:
+
+```ini
+output * bg $HOME/Pictures/wallpaper.jpg fill
+```
+
+Save the file and reload Sway:
+
+```bash
+swaymsg reload
+```
+
+## 4. Waybar
+
+The configuration files are located in `config/waybar/`:
+
+- `config`
+- `style.css`
+
+Copy the files:
+
+```bash
+mkdir -p ~/.config/waybar
+
+cp config/waybar/config ~/.config/waybar/
+cp config/waybar/style.css ~/.config/waybar/
+```
+
+To start Waybar manually:
+
+```bash
+waybar
+```
+
+To launch Waybar automatically with Sway, add the following line to `~/.config/sway/config`:
+
+```ini
+exec_always waybar
+```
+
+## 5. Rofi
+
+The main Rofi configuration is located at `config/rofi/config.rasi`.
+
+Copy it to your configuration directory:
+
+```bash
+mkdir -p ~/.config/rofi
+cp config/rofi/config.rasi ~/.config/rofi/
+```
+
+### Installing the Themes
+
+The five themes are located in `usr-share/rofi/themes/`:
+
+- `Testarossa_Night_Drive.rasi`
+- `Testarossa_Night_Drive2.rasi`
+- `Testarossa_Night_Drive3.rasi`
+- `Testarossa_Night_Drive4.rasi`
+- `Testarossa_Night_Drive5.rasi`
+
+Install them in Rofi's global theme directory:
+
+```bash
+sudo mkdir -p /usr/share/rofi/themes
+sudo cp -r usr-share/rofi/themes/* /usr/share/rofi/themes/
+```
+
+### Selecting a Theme Variation
+
+To launch Rofi using one of the available variations:
+
+```bash
+rofi -show drun -theme Testarossa_Night_Drive
+```
+
+Change the theme name to select another variation.
+
+The `config.rasi` file already includes a theme selection. If you prefer another variation, change the selection in the configuration or use the command above directly.
+
+## 6. Foot (Terminal)
+
+The Foot configuration is located at `config/foot/foot.ini`.
+
+Copy it to the corresponding configuration directory:
+
+```bash
+mkdir -p ~/.config/foot
+cp config/foot/foot.ini ~/.config/foot/
+```
+
+To launch Foot:
+
+```bash
+foot
+```
+
+To use Foot as the default terminal in Sway, configure:
+
+```ini
+set $term foot
+bindsym $mod+Return exec $term
+```
+
+## 7. GTK3 and GTK4
+
+The GTK themes are located in `themes/TESTAROSSA_NIGHT_DRIVE/`.
+
+Directory structure:
+
+```text
+TESTAROSSA_NIGHT_DRIVE/
+├── gtk-3.0/
+│   └── gtk.css
+├── gtk-4.0/
+│   ├── gtk-dark.css
+│   └── gtk.css
+└── index.theme
+```
+
+### GTK3
+
+Copy the theme directory to `~/.themes/`:
+
+```bash
+mkdir -p ~/.themes
+cp -r themes/TESTAROSSA_NIGHT_DRIVE ~/.themes/
+```
+
+### GTK4
+
+In addition to installing the theme in `~/.themes`, copy the GTK4 files to the user's configuration directory:
+
+```bash
+mkdir -p ~/.config/gtk-4.0
+
+cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk.css ~/.config/gtk-4.0/
+cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk-dark.css ~/.config/gtk-4.0/
+```
+
+## 8. Dunst
+
+The Dunst configuration is located at `config/dunst/dunstrc`.
+
+Copy it to the configuration directory:
+
+```bash
+mkdir -p ~/.config/dunst
+cp config/dunst/dunstrc ~/.config/dunst/
+```
+
+To start Dunst manually:
+
+```bash
+dunst
+```
+
+To launch Dunst automatically with Sway, add:
+
+```ini
+exec_always dunst
+```
+
+## 9. Swaylock
+
+The Swaylock configuration is located at `config/swaylock/config`.
+
+Copy it to the corresponding directory:
+
+```bash
+mkdir -p ~/.config/swaylock
+cp config/swaylock/config ~/.config/swaylock/
+```
+
+To lock your session:
+
+```bash
+swaylock
+```
+
+To add a keyboard shortcut in Sway:
+
+```ini
+bindsym $mod+Shift+x exec swaylock
+```
+
+## 10. SDDM
+
+The project includes three SDDM theme versions, available in `usr-share/sddm/themes/`:
+
+| Directory | Language |
+|---|---|
+| `testarossa-EN` | English |
+| `testarossa-ESP` | Spanish |
+| `testarossa-PT-BR` | Brazilian Portuguese |
+
+Choose your preferred language and install the corresponding directory.
+
+### Brazilian Portuguese
+
+```bash
+sudo cp -r usr-share/sddm/themes/testarossa-PT-BR /usr/share/sddm/themes/
+```
+
+### English
+
+```bash
+sudo cp -r usr-share/sddm/themes/testarossa-EN /usr/share/sddm/themes/
+```
+
+### Spanish
+
+```bash
+sudo cp -r usr-share/sddm/themes/testarossa-ESP /usr/share/sddm/themes/
+```
+
+### Enabling the Theme
+
+Edit the SDDM configuration file:
+
+```bash
+sudo nano /etc/sddm.conf
+```
+
+Add or modify the following section:
+
+```ini
+[Theme]
+Current=testarossa-PT-BR
+```
+
+Replace `testarossa-PT-BR` with the directory name of your selected language.
+
+Save the file. The theme will be applied the next time the login screen starts.
+
+---
+
+## Project Structure
+
+```text
+linux-Noctiluca/
+│
+├── Captura/
+│
+├── config/
+│   ├── dunst/
+│   │   └── dunstrc
+│   ├── foot/
+│   │   └── foot.ini
+│   ├── gtk-4.0/
+│   │   └── gtk.css
+│   ├── rofi/
+│   │   └── config.rasi
+│   ├── sway/
+│   │   └── config
+│   ├── swaylock/
+│   │   └── config
+│   └── waybar/
+│       ├── config
+│       └── style.css
+│
+├── themes/
+│   └── TESTAROSSA_NIGHT_DRIVE/
+│       ├── gtk-3.0/
+│       │   └── gtk.css
+│       ├── gtk-4.0/
+│       │   ├── gtk-dark.css
+│       │   └── gtk.css
+│       └── index.theme
+│
+├── usr-share/
+│   ├── rofi/
+│   │   └── themes/
+│   │       ├── Testarossa_Night_Drive.rasi
+│   │       ├── Testarossa_Night_Drive2.rasi
+│   │       ├── Testarossa_Night_Drive3.rasi
+│   │       ├── Testarossa_Night_Drive4.rasi
+│   │       └── Testarossa_Night_Drive5.rasi
+│   │
+│   └── sddm/
+│       └── themes/
+│           ├── testarossa-EN/
+│           ├── testarossa-ESP/
+│           └── testarossa-PT-BR/
+│
+├── LICENSE
+└── README.md
+```
+
+---
+
+<p align="center">
+  <strong>linux-Noctiluca</strong>
+
+
+  
+  <br>
+  <sub>Thank you for checking out the project!</sub>
+</p>
+
+
+
+# ESP
+--------------------------------------------------------------
+
+## <p align="center">linux-Noctiluca
+
+<p align="center">
+  <strong>Un tema completo para Sway Linux</strong>
+  <br>
+  <sub>Sway · Waybar · Rofi · Foot · GTK3 · GTK4 · Dunst · Swaylock · SDDM</sub>
+</p>
+
+---
+
+## Sobre el proyecto
+
+Noctiluca nació de una serie de inspiraciones que comenzó con el contacto con GTA VI. Los colores, la música de fondo, las misiones y la atmósfera general del juego despertaron referencias que recordaban a Scarface, aportando otra capa de inspiración a la idea.
+
+A esto se sumó la atmósfera de las carreras y la cultura automovilística de + Fast & Furious 2, en particular, junto con la imagen de un Ferrari Testarossa blanco.
+
+La combinación de todas estas referencias, cada una aportando algo diferente, terminó dando origen a la identidad visual de Noctiluca y a la creación de este tema para Sway Linux.
+
+### ¿Qué incluye?
+
+- **Sway** — Gestor de ventanas.
+- **Waybar** — Barra de estado.
+- **Rofi** — Lanzador de aplicaciones y menús.
+- **Foot** — Emulador de terminal.
+- **GTK3** — Tema para aplicaciones GTK3.
+- **GTK4** — Tema para aplicaciones GTK4.
+- **Dunst** — Sistema de notificaciones.
+- **Swaylock** — Bloqueador de pantalla.
+- **SDDM** — Tema para la pantalla de inicio de sesión.
+
+<p align="center">
+  <strong>NOCTILUCA</strong>
+  <br>
+  <sub>Una combinación de referencias, una única identidad.</sub>
+</p>
+
+---
+
+# Vista previa
+
+## Escritorio
+
+<p align="center">
+  <!-- AÑADE AQUÍ LA VISTA PREVIA PRINCIPAL -->
+  <img src="Captura/2026-12-15T18:16:45,249467120-03:00.png" width="100%" alt="Escritorio Noctiluca">
+</p>
+
+## Sway y Waybar
+  ![Vista previa](Captura/Barra.jpg)
+  --------------------------------------
+  
+![Vista previa](Captura/2026-12-15T13:53:16,188115773-03:00.png)
+
+---------------------------------------
+
+<p align="center">
+
+  <img src="Captura/Baterias.jpg" width="49%" alt="Waybar">
+
+
+</p>
+
+## ROFI
+
+<p align="center">
+  <!-- AÑADE AQUÍ LAS VISTAS PREVIAS DE LAS DIFERENTES VARIANTES -->
+  <img src="Captura/2026-12-15T12:32:25,833856293-03:00.png" width="100%" alt="Rofi">
+</p>
+
+## GTK3 y GTK4
+
+<p align="center">
+  <!-- AÑADE AQUÍ LAS VISTAS PREVIAS -->
+  <img src="Captura/2026-12-15T12:36:44,262168660-03:00.png" width="100%" alt="GTK3">
+  <img src="Captura/2026-12-15T13:33:18,419665987-03:00.png" width="100%" alt="GTK4">
+</p>
+
+## Foot, Dunst y Swaylock
+
+<p align="center">
+  <!-- AÑADE AQUÍ LAS VISTAS PREVIAS -->
+  <img src="Captura/2026-12-15T13:35:12,595232525-03:00.png" width="100%" alt="Foot">
+    <img src="Captura/2026-12-15T13:36:31,528663888-03:00.png" width="100%" alt="Foot">
+  <img src="Captura/2026-12-15T13:43:45,759562378-03:00.png" width="100%" alt="Dunst">
+  <img src="Captura/IMG_20261215_011520_HDR.jpg" width="100%" alt="Swaylock">
+    <img src="Captura/Imagem Não Salva 2.jpg" width="100%" alt="Swaylock">
+
+</p>
+
+## SDDM
+
+<p align="center">
+  <!-- AÑADE AQUÍ LA VISTA PREVIA -->
+  <img src="Captura/es.png" width="100%" alt="SDDM">
+    <img src="Captura/es2.png" width="100%" alt="SDDM">
+
+</p>
+
+---
+
+# Instalación
+
+## 1. Clonar el repositorio
+
+```bash
+git clone https://github.com/DionatanFelipe/linux-Noctiluca.git
+cd linux-Noctiluca
+```
+
+## 2. Copia de seguridad de las configuraciones existentes
+
+Antes de instalar, se recomienda realizar una copia de seguridad de las configuraciones actuales:
+
+```bash
+mkdir -p ~/backup
+
+cp -r ~/.config/dunst ~/backup/ 2>/dev/null
+cp -r ~/.config/foot ~/backup/ 2>/dev/null
+cp -r ~/.config/rofi ~/backup/ 2>/dev/null
+cp -r ~/.config/sway ~/backup/ 2>/dev/null
+cp -r ~/.config/swaylock ~/backup/ 2>/dev/null
+cp -r ~/.config/waybar ~/backup/ 2>/dev/null
+```
+
+## 3. Sway
+
+La configuración de Sway se encuentra en `config/sway/config`.
+
+Cópiala al directorio de configuración:
+
+```bash
+mkdir -p ~/.config/sway
+cp config/sway/config ~/.config/sway/config
+```
+
+### Configuración del fondo de pantalla
+
+Abre el archivo de configuración:
+
+```bash
+nano ~/.config/sway/config
+```
+
+Busca la siguiente línea:
+
+```ini
+output * bg $HOME/img/wallpaper/2470594.jpg fill
+```
+
+Cambia la ruta por la ubicación de tu fondo de pantalla:
+
+```ini
+output * bg $HOME/Pictures/wallpaper.jpg fill
+```
+
+Guarda el archivo y recarga Sway:
+
+```bash
+swaymsg reload
+```
+
+## 4. Waybar
+
+Los archivos de configuración se encuentran en `config/waybar/`:
+
+- `config`
+- `style.css`
+
+Copia los archivos:
+
+```bash
+mkdir -p ~/.config/waybar
+
+cp config/waybar/config ~/.config/waybar/
+cp config/waybar/style.css ~/.config/waybar/
+```
+
+Para iniciar Waybar manualmente:
+
+```bash
+waybar
+```
+
+Para iniciar Waybar automáticamente junto con Sway, añade la siguiente línea a `~/.config/sway/config`:
+
+```ini
+exec_always waybar
+```
+
+## 5. Rofi
+
+La configuración principal de Rofi se encuentra en `config/rofi/config.rasi`.
+
+Cópiala al directorio de configuración:
+
+```bash
+mkdir -p ~/.config/rofi
+cp config/rofi/config.rasi ~/.config/rofi/
+```
+
+### Instalación de los temas
+
+Los cinco temas se encuentran en `usr-share/rofi/themes/`:
+
+- `Testarossa_Night_Drive.rasi`
+- `Testarossa_Night_Drive2.rasi`
+- `Testarossa_Night_Drive3.rasi`
+- `Testarossa_Night_Drive4.rasi`
+- `Testarossa_Night_Drive5.rasi`
+
+Instálalos en el directorio global de temas de Rofi:
+
+```bash
+sudo mkdir -p /usr/share/rofi/themes
+sudo cp -r usr-share/rofi/themes/* /usr/share/rofi/themes/
+```
+
+### Seleccionar una variante
+
+Para iniciar Rofi utilizando una de las variantes disponibles:
+
+```bash
+rofi -show drun -theme Testarossa_Night_Drive
+```
+
+Cambia el nombre del tema para seleccionar otra variante.
+
+El archivo `config.rasi` ya incluye una selección de tema. Si prefieres utilizar otra variante, modifica la selección en la configuración o utiliza directamente el comando anterior.
+
+## 6. Foot (Terminal)
+
+La configuración de Foot se encuentra en `config/foot/foot.ini`.
+
+Cópiala al directorio correspondiente:
+
+```bash
+mkdir -p ~/.config/foot
+cp config/foot/foot.ini ~/.config/foot/
+```
+
+Para iniciar Foot:
+
+```bash
+foot
+```
+
+Para utilizar Foot como terminal predeterminado en Sway, configura:
+
+```ini
+set $term foot
+bindsym $mod+Return exec $term
+```
+
+## 7. GTK3 y GTK4
+
+Los temas se encuentran en `themes/TESTAROSSA_NIGHT_DRIVE/`.
+
+Estructura:
+
+```text
+TESTAROSSA_NIGHT_DRIVE/
+├── gtk-3.0/
+│   └── gtk.css
+├── gtk-4.0/
+│   ├── gtk-dark.css
+│   └── gtk.css
+└── index.theme
+```
+
+### GTK3
+
+Copia la carpeta del tema a `~/.themes/`:
+
+```bash
+mkdir -p ~/.themes
+cp -r themes/TESTAROSSA_NIGHT_DRIVE ~/.themes/
+```
+
+### GTK4
+
+Además de instalar el tema en `~/.themes`, copia los archivos GTK4 al directorio de configuración del usuario:
+
+```bash
+mkdir -p ~/.config/gtk-4.0
+
+cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk.css ~/.config/gtk-4.0/
+cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk-dark.css ~/.config/gtk-4.0/
+```
+
+## 8. Dunst
+
+La configuración de Dunst se encuentra en `config/dunst/dunstrc`.
+
+Cópiala al directorio de configuración:
+
+```bash
+mkdir -p ~/.config/dunst
+cp config/dunst/dunstrc ~/.config/dunst/
+```
+
+Para iniciar Dunst manualmente:
+
+```bash
+dunst
+```
+
+Para iniciar Dunst automáticamente junto con Sway, añade:
+
+```ini
+exec_always dunst
+```
+
+## 9. Swaylock
+
+La configuración de Swaylock se encuentra en `config/swaylock/config`.
+
+Cópiala al directorio correspondiente:
+
+```bash
+mkdir -p ~/.config/swaylock
+cp config/swaylock/config ~/.config/swaylock/
+```
+
+Para bloquear la sesión:
+
+```bash
+swaylock
+```
+
+Para añadir un atajo de teclado en Sway:
+
+```ini
+bindsym $mod+Shift+x exec swaylock
+```
+
+## 10. SDDM
+
+El proyecto incluye tres versiones del tema SDDM, disponibles en `usr-share/sddm/themes/`:
+
+| Directorio | Idioma |
+|---|---|
+| `testarossa-EN` | Inglés |
+| `testarossa-ESP` | Español |
+| `testarossa-PT-BR` | Portugués brasileño |
+
+Elige el idioma que prefieras e instala la carpeta correspondiente.
+
+### Portugués brasileño
+
+```bash
+sudo cp -r usr-share/sddm/themes/testarossa-PT-BR /usr/share/sddm/themes/
+```
+
+### Inglés
+
+```bash
+sudo cp -r usr-share/sddm/themes/testarossa-EN /usr/share/sddm/themes/
+```
+
+### Español
+
+```bash
+sudo cp -r usr-share/sddm/themes/testarossa-ESP /usr/share/sddm/themes/
+```
+
+### Activar el tema
+
+Edita el archivo de configuración de SDDM:
+
+```bash
+sudo nano /etc/sddm.conf
+```
+
+Añade o modifica la siguiente sección:
+
+```ini
+[Theme]
+Current=testarossa-PT-BR
+```
+
+Sustituye `testarossa-PT-BR` por el nombre del directorio del idioma seleccionado.
+
+Guarda el archivo. El tema se aplicará la próxima vez que se inicie la pantalla de inicio de sesión.
+
+---
+
+## Estructura del proyecto
+
+```text
+linux-Noctiluca/
+│
+├── Captura/
+│
+├── config/
+│   ├── dunst/
+│   │   └── dunstrc
+│   ├── foot/
+│   │   └── foot.ini
+│   ├── gtk-4.0/
+│   │   └── gtk.css
+│   ├── rofi/
+│   │   └── config.rasi
+│   ├── sway/
+│   │   └── config
+│   ├── swaylock/
+│   │   └── config
+│   └── waybar/
+│       ├── config
+│       └── style.css
+│
+├── themes/
+│   └── TESTAROSSA_NIGHT_DRIVE/
+│       ├── gtk-3.0/
+│       │   └── gtk.css
+│       ├── gtk-4.0/
+│       │   ├── gtk-dark.css
+│       │   └── gtk.css
+│       └── index.theme
+│
+├── usr-share/
+│   ├── rofi/
+│   │   └── themes/
+│   │       ├── Testarossa_Night_Drive.rasi
+│   │       ├── Testarossa_Night_Drive2.rasi
+│   │       ├── Testarossa_Night_Drive3.rasi
+│   │       ├── Testarossa_Night_Drive4.rasi
+│   │       └── Testarossa_Night_Drive5.rasi
+│   │
+│   └── sddm/
+│       └── themes/
+│           ├── testarossa-EN/
+│           ├── testarossa-ESP/
+│           └── testarossa-PT-BR/
+│
+├── LICENSE
+└── README.md
+```
+
+---
+
+<p align="center">
+  <strong>linux-Noctiluca</strong>
+  <br>
+  <sub>¡Gracias por visitar el proyecto!</sub>
+</p>
+
