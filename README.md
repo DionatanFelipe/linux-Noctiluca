@@ -377,8 +377,8 @@ Edite a configuração do SDDM:
 sudo nano /etc/sddm.conf
 ```
 
-Adicione ou altere:
-
+Adicione ou altere;
+Identifique o antigo e coloque # na frente de seu nome para não ocorrer conflitos.
 ```ini
 [Theme]
 Current=testarossa-PT-BR
@@ -827,11 +827,11 @@ Edit the SDDM configuration file:
 sudo nano /etc/sddm.conf
 ```
 
-Add or modify the following section:
-
+Add or modify the following section;
+ Identify the old one and put a # in front of its name to avoid conflicts.
 ```ini
 [Theme]
-Current=testarossa-PT-BR
+Current=testarossa-ESP
 ```
 
 Replace `testarossa-PT-BR` with the directory name of your selected language.
@@ -1281,11 +1281,11 @@ Edita el archivo de configuración de SDDM:
 sudo nano /etc/sddm.conf
 ```
 
-Añade o modifica la siguiente sección:
-
+Añade o modifica la siguiente sección;
+Identifica el antiguo y pon un # delante de su nombre para evitar conflictos.
 ```ini
 [Theme]
-Current=testarossa-PT-BR
+Current=testarossa-ESP
 ```
 
 Sustituye `testarossa-PT-BR` por el nombre del directorio del idioma seleccionado.
