@@ -1,0 +1,50 @@
+# ==========================================================
+# SWAYLOCK — TESTAROSSA V12 NIGHT COCKPIT
+# GT6 / VICE CITY / 1980s SUPERCAR
+# ROSSO CORSA / AFTER HOURS
+          linux-Noctiluca
+# ==========================================================
+
+# ---------- BACKGROUND ----------
+
+image="$HOME/img/wallpaper/ferrari-testarossa-1986-car-auto-1002.jpg"
+scaling=fill
+
+# ---------- TYPOGRAPHY ----------
+
+font=DejaVu Sans Mono
+font-size=32
+
+# ---------- ANALOG GAUGE ----------
+
+indicator-radius=250
+indicator-thickness=35
+
+# ---------- RESTING: ENGINE IDLE ----------
+
+ring-color=#B81F36
+inside-color=#080B11
+text-color=#F1EAF5
+
+# ---------- GEAR SHIFT: IGNITION ----------
+
+key-hl-color=#E5323D
+bs-hl-color=#FFB454
+
+# ---------- SUCCESS: METALLIC WHITE ----------
+
+ring-ver-color=#F1EAF5
+inside-ver-color=#080B11
+text-ver-color=#FFFFFF
+
+# ---------- FAILURE: ENGINE REDLINE ----------
+
+ring-wrong-color=#FF3025
+inside-wrong-color=#240605
+text-wrong-color=#FF665F
+
+# ---------- INVISIBLE LINES ----------
+
+line-color=#00000000
+separator-color=#00000000
+

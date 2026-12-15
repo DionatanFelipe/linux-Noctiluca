@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+name=linux-Noctiluca
+author=Dionatan Felipe De Souza
+website=https://github.com/DionatanFelipe/linux-Noctiluca
+Comment=Vice City x Ferrari Testarossa x Bianco - Island Edition
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=linux-Noctiluca

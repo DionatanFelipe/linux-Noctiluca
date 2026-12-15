@@ -1,0 +1,186 @@
+
+/* ==========================================================
+   TESTAROSSA NIGHT DRIVE
+   VICE CITY AFTER HOURS
+   ROFI 2.1.2
+   ========================================================== */
+
+* {
+    font: "Iosevka Nerd Font Medium 11";
+    background-color: transparent;
+    text-color: #F1EAF5;
+}
+
+/* ---------- WINDOW ---------- */
+
+window {
+    transparency: "real";
+    background-color: #211A2BF0;
+
+    border: 2px;
+    border-color: #F17DBD;
+    border-radius: 17px;
+
+    padding: 4px;
+    width: 920px;
+}
+
+/* ---------- MAIN PANEL ---------- */
+
+mainbox {
+    background-color: #35243AE8;
+    border: 1px;
+    border-color: #8C527E;
+    border-radius: 13px;
+
+    padding: 18px 22px;
+    spacing: 15px;
+}
+
+/* ---------- SEARCH BAR ---------- */
+
+inputbar {
+    background-color: #172E40EE;
+
+    border: 2px;
+    border-color: #38C9E8;
+    border-radius: 10px;
+
+    padding: 17px 20px;
+    spacing: 15px;
+}
+
+prompt {
+    background-color: transparent;
+    text-color: #FF79C6;
+}
+
+entry {
+    background-color: transparent;
+    text-color: #FFFFFF;
+    placeholder-color: #B6A1BA;
+    cursor: text;
+    cursor-color: #FF79C6;
+    cursor-width: 3px;
+}
+
+/* ---------- APPLICATION LIST ---------- */
+
+listview {
+    background-color: transparent;
+    border: 0px;
+
+    padding: 6px;
+    spacing: 9px;
+
+    lines: 10;
+    columns: 1;
+    fixed-height: false;
+    dynamic: true;
+    scrollbar: false;
+}
+
+/* ---------- APPLICATION CARDS ---------- */
+
+element {
+    background-color: #29243ACC;
+
+    border: 1px;
+    border-color: #59445F99;
+    border-radius: 9px;
+
+    padding: 14px 17px;
+    spacing: 17px;
+
+    text-color: #EDE7F2;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: #29243ACC;
+    text-color: #EDE7F2;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 33px;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    highlight: bold #FFD166;
+}
+
+/* ---------- SELECTED: AFTERBURNER ---------- */
+
+element selected.normal {
+    background-color: #792B65DD;
+    background-image: linear-gradient(
+        to right,
+        #F02F91,
+        #B83283,
+        #542E78
+    );
+
+    border: 2px;
+    border-color: #FF91D0;
+    border-radius: 9px;
+
+    text-color: #FFFFFF;
+}
+
+/* ---------- URGENT ---------- */
+
+element normal.urgent,
+element alternate.urgent {
+    background-color: #4C202FCC;
+    text-color: #FF9990;
+}
+
+element selected.urgent {
+    background-color: #A52F4C;
+    border: 2px;
+    border-color: #FF766F;
+    text-color: #FFFFFF;
+}
+
+/* ---------- ACTIVE ---------- */
+
+element normal.active,
+element alternate.active {
+    background-color: #263A35CC;
+    text-color: #A8DDBD;
+}
+
+element selected.active {
+    background-color: #365849;
+    border: 2px;
+    border-color: #63D6A0;
+    text-color: #FFFFFF;
+}
+
+/* ---------- SCROLLBAR ---------- */
+
+scrollbar {
+    background-color: #211A2B88;
+    handle-color: #F17DBD;
+    handle-width: 5px;
+    handle-rounded-corners: true;
+}
+
+/* ---------- MESSAGES ---------- */
+
+message {
+    background-color: #29243ACC;
+    border: 1px;
+    border-color: #38C9E8;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+textbox {
+    background-color: transparent;
+    text-color: #DCE7F2;
+}
+

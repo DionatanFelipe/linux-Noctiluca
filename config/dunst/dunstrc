@@ -1,0 +1,129 @@
+[global]
+    # ==========================================================
+    # TESTAROSSA NIGHT DRIVE
+    # COCKPIT / VICE CITY LUXURY
+    # linux-Noctiluca
+    # ==========================================================
+
+    font = "Inter 10"
+
+    # ---------- GEOMETRIA ----------
+
+    width = 360
+    height = "(80, 180)"
+    origin = top-right
+    offset = (18, 48)
+    notification_limit = 5
+
+    # ---------- COMPOSIÇÃO ----------
+
+    padding = 13
+    horizontal_padding = 15
+    text_icon_padding = 12
+    line_height = 2
+
+    # ---------- MOLDURA E MÓDULOS ----------
+
+    frame_width = 1
+    frame_color = "#38C9E8"
+    corner_radius = 11
+    gap_size = 9
+    separator_height = 1
+    separator_color = "#34465D"
+
+    # ---------- TRANSPARÊNCIA ----------
+
+    transparency = 0
+
+    # ---------- BARRA DE PROGRESSO ----------
+
+    progress_bar = true
+    progress_bar_height = 4
+    progress_bar_frame_width = 0
+    progress_bar_min_width = 160
+    progress_bar_max_width = 320
+    progress_bar_corner_radius = 3
+
+    # ---------- ÍCONES ----------
+
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+    icon_corner_radius = 6
+
+    # ---------- TEXTO ----------
+
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = top
+    word_wrap = yes
+    ellipsize = end
+    ignore_newline = no
+
+    # ---------- COMPORTAMENTO ----------
+
+    idle_threshold = 120
+    timeout = 5
+    show_age_threshold = 60
+    sort = urgency_descending
+    indicate_hidden = yes
+    stack_duplicates = true
+    hide_duplicate_count = false
+    show_indicators = yes
+
+    # ---------- INTERAÇÃO ----------
+
+    mouse_left_click = close_current
+    mouse_middle_click = do_action
+    mouse_right_click = close_all
+
+
+# ============================================================
+# LOW — QUIET SYSTEM
+# ============================================================
+
+[urgency_low]
+    background = "#101827"
+    foreground = "#8295AD"
+    frame_color = "#34465D"
+    highlight = "#8C82FF"
+    timeout = 4
+
+
+# ============================================================
+# NORMAL — VICE CITY SIGNAL
+# ============================================================
+
+[urgency_normal]
+    background = "#172337"
+    foreground = "#F1EAF5"
+    frame_color = "#38C9E8"
+    highlight = "#38C9E8"
+    timeout = 5
+
+
+# ============================================================
+# CRITICAL — ROSSO CORSA
+# ============================================================
+
+[urgency_critical]
+    background = "#251A2A"
+    foreground = "#FFFFFF"
+    frame_color = "#E5323D"
+    highlight = "#FFB454"
+    timeout = 0
+
+
+# ============================================================
+# MEDIA — VIOLET AFTER HOURS
+# ============================================================
+
+[media]
+    appname = "playerctl"
+    background = "#211F3B"
+    foreground = "#F1EAF5"
+    frame_color = "#8C82FF"
+    highlight = "#F17DBD"
+    timeout = 4
+

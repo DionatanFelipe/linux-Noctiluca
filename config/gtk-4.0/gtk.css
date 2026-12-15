@@ -1,0 +1,396 @@
+/* ==========================================================
+   TESTAROSSA NIGHT DRIVE  ·  Island Edition
+   Vice City neon  ×  Ferrari Testarossa  ×  Bianco
+   
+       linux-Noctiluca
+   ----------------------------------------------------------
+   Toda cor do tema nasce aqui. Mude uma vez, muda em tudo.
+   ========================================================== */
+
+/* --- Canvas e ilhas ---------------------------------------- */
+@define-color bg_deep        #0B111D;   /* fundo dos campos / vãos       */
+@define-color bg_dark        #101827;   /* canvas da janela              */
+@define-color bg_color       #172337;   /* ilha base                     */
+@define-color bg_surface     #1B2940;   /* ilha elevada (headerbar)      */
+@define-color bg_elevated    #253752;   /* hover / popover / menu        */
+@define-color bg_hover       #304B68;
+@define-color input_bg       #0F1A2C;
+
+/* --- Texto: Bianco ----------------------------------------- */
+@define-color bianco         #FBF7F2;
+@define-color fg_color       #F1EAF5;
+@define-color fg_dim         #AFC2D6;
+@define-color fg_muted       #8295AD;
+@define-color fg_disabled    #64758C;
+
+/* --- Acentos: Vice City + Rosso Corsa ---------------------- */
+@define-color accent_color   #38C9E8;   /* ciano — ignição               */
+@define-color accent_light   #8EDDF2;
+@define-color accent_dark    #24566B;
+@define-color accent_violet  #8C82FF;
+@define-color accent_pink    #F17DBD;
+@define-color accent_coral   #FF665F;
+@define-color rosso          #E5323D;   /* Rosso Corsa — perigo/fechar   */
+@define-color rosso_deep     #B81F36;
+@define-color accent_amber   #FFB454;
+@define-color accent_green   #63D6A0;
+
+/* --- Linhas ------------------------------------------------ */
+@define-color line           rgba(143,178,215,0.16);
+@define-color line_strong    rgba(143,178,215,0.30);
+
+/* --- Estados ----------------------------------------------- */
+@define-color error_color    #FF665F;
+@define-color success_color  #63D6A0;
+@define-color warning_color  #FFB454;
+@define-color info_color     #38C9E8;
+
+/* --- Compatibilidade GTK clássica -------------------------- */
+@define-color theme_bg_color            #101827;
+@define-color theme_fg_color            #F1EAF5;
+@define-color theme_base_color          #172337;
+@define-color theme_text_color          #F1EAF5;
+@define-color theme_selected_bg_color   #8C82FF;
+@define-color theme_selected_fg_color   #FBF7F2;
+@define-color theme_unfocused_bg_color  #101827;
+@define-color theme_unfocused_fg_color  #AFC2D6;
+@define-color theme_unfocused_base_color #172337;
+@define-color theme_unfocused_text_color #AFC2D6;
+@define-color theme_unfocused_selected_bg_color #5F579E;
+@define-color theme_unfocused_selected_fg_color #FBF7F2;
+@define-color borders                   rgba(143,178,215,0.16);
+@define-color unfocused_borders         rgba(143,178,215,0.10);
+@define-color insensitive_bg_color      #141E31;
+@define-color insensitive_fg_color      #64758C;
+@define-color insensitive_base_color    #101827;
+@define-color content_view_bg           #172337;
+@define-color link_color                #38C9E8;
+@define-color visited_link_color        #A69AFF;
+@define-color warning_color_adw         #FFB454;
+
+/* ==========================================================
+   ▌LIBADWAITA — cores nomeadas + forma
+   Apps libadwaita ignoram o nome do tema GTK e leem apenas
+   ~/.config/gtk-4.0/gtk.css  →  este arquivo.
+   ========================================================== */
+
+@define-color accent_bg_color            #38C9E8;
+@define-color accent_fg_color            #06141C;
+@define-color destructive_color          #FF7C84;
+@define-color destructive_bg_color       #E5323D;
+@define-color destructive_fg_color       #FBF7F2;
+@define-color success_bg_color           #3FBF86;
+@define-color success_fg_color           #06141C;
+@define-color warning_bg_color           #FFB454;
+@define-color warning_fg_color           #1A1203;
+@define-color error_bg_color             #E5323D;
+@define-color error_fg_color             #FBF7F2;
+
+@define-color window_bg_color            #101827;
+@define-color window_fg_color            #F1EAF5;
+@define-color view_bg_color              #172337;
+@define-color view_fg_color              #F1EAF5;
+
+@define-color headerbar_bg_color         #1B2940;
+@define-color headerbar_fg_color         #F1EAF5;
+@define-color headerbar_border_color     rgba(143, 178, 215, 0.20);
+@define-color headerbar_backdrop_color   #162033;
+@define-color headerbar_shade_color      rgba(0, 0, 0, 0.30);
+@define-color headerbar_darker_shade_color rgba(0, 0, 0, 0.40);
+
+@define-color sidebar_bg_color           #141E31;
+@define-color sidebar_fg_color           #F1EAF5;
+@define-color sidebar_backdrop_color     #111A2B;
+@define-color sidebar_border_color       rgba(143, 178, 215, 0.14);
+@define-color sidebar_shade_color        rgba(0, 0, 0, 0.30);
+@define-color secondary_sidebar_bg_color #101827;
+@define-color secondary_sidebar_fg_color #F1EAF5;
+@define-color secondary_sidebar_backdrop_color #0E1522;
+@define-color secondary_sidebar_border_color rgba(143, 178, 215, 0.14);
+@define-color secondary_sidebar_shade_color rgba(0, 0, 0, 0.30);
+
+@define-color card_bg_color              #1B2940;
+@define-color card_fg_color              #F1EAF5;
+@define-color card_shade_color           rgba(0, 0, 0, 0.30);
+
+@define-color dialog_bg_color            #141E31;
+@define-color dialog_fg_color            #F1EAF5;
+
+@define-color popover_bg_color           #253752;
+@define-color popover_fg_color           #F1EAF5;
+@define-color popover_shade_color        rgba(0, 0, 0, 0.30);
+
+@define-color shade_color                rgba(0, 0, 0, 0.30);
+@define-color scrollbar_outline_color    rgba(0, 0, 0, 0.0);
+@define-color thumbnail_bg_color         #1B2940;
+@define-color thumbnail_fg_color         #F1EAF5;
+@define-color overview_bg_color          #0B111D;
+@define-color overview_fg_color          #F1EAF5;
+
+/* --- Janela ------------------------------------------------ */
+
+window.csd {
+    border-radius: 20px;
+    box-shadow: 0 14px 36px 2px rgba(0, 0, 0, 0.60),
+                0 0 0 1px rgba(56, 201, 232, 0.50);
+}
+
+window.csd:backdrop {
+    box-shadow: 0 8px 22px 1px rgba(0, 0, 0, 0.40),
+                0 0 0 1px rgba(143, 178, 215, 0.12);
+}
+
+window.csd.tiled,
+window.csd.tiled-top,
+window.csd.tiled-bottom,
+window.csd.tiled-left,
+window.csd.tiled-right {
+    border-radius: 18px;
+    box-shadow: 0 0 0 1px rgba(56, 201, 232, 0.60);
+}
+
+window.csd.tiled:backdrop {
+    box-shadow: 0 0 0 1px rgba(143, 178, 215, 0.14);
+}
+
+window.csd.maximized,
+window.csd.fullscreen {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* --- Headerbar: ilha flutuante ----------------------------- */
+
+headerbar {
+    min-height: 40px;
+    margin: 8px 8px 0 8px;
+    border: 1px solid rgba(143, 178, 215, 0.20);
+    border-radius: 14px;
+    background-image: linear-gradient(to bottom,
+                                      rgba(255, 255, 255, 0.06),
+                                      rgba(255, 255, 255, 0.0) 55%);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32),
+                inset 0 -2px 0 rgba(241, 125, 189, 0.22);
+}
+
+headerbar:backdrop {
+    background-image: none;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+}
+
+headerbar .title,
+headerbar windowtitle .title {
+    font-weight: 800;
+    color: @bianco;
+}
+
+windowcontrols button {
+    border-radius: 999px;
+}
+
+windowcontrols button.close:hover {
+    color: @bianco;
+    background-color: @rosso;
+    box-shadow: 0 0 12px rgba(229, 50, 61, 0.50);
+}
+
+/* Cabeçalhos "flat" (dentro de sidebars e conteúdo) não flutuam */
+headerbar.flat,
+.flat headerbar,
+.toolbar headerbar {
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background-image: none;
+}
+
+/* --- Botões ------------------------------------------------ */
+
+button {
+    border-radius: 12px;
+    font-weight: 600;
+    transition: background-color 160ms ease,
+                box-shadow 160ms ease,
+                color 160ms ease;
+}
+
+button:hover:not(.flat):not(.suggested-action):not(.destructive-action) {
+    box-shadow: 0 0 14px rgba(56, 201, 232, 0.14);
+}
+
+button.circular,
+button.pill,
+windowcontrols button,
+button.titlebutton {
+    border-radius: 999px;
+}
+
+button.suggested-action {
+    color: @accent_fg_color;
+    font-weight: 800;
+    background-image: linear-gradient(to bottom, #62DCF4, #2DB6D8);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35),
+                0 0 16px rgba(56, 201, 232, 0.28);
+}
+
+button.suggested-action:hover {
+    background-image: linear-gradient(to bottom, #7BE6FA, #3FC6E8);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35),
+                0 0 22px rgba(56, 201, 232, 0.45);
+}
+
+button.destructive-action {
+    font-weight: 800;
+    background-image: linear-gradient(to bottom, #F0434E, #C92A3C);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35),
+                0 0 16px rgba(229, 50, 61, 0.30);
+}
+
+button.destructive-action:hover {
+    background-image: linear-gradient(to bottom, #FF5560, #D8303F);
+}
+
+.linked > button:first-child { border-top-left-radius: 12px;  border-bottom-left-radius: 12px; }
+.linked > button:last-child  { border-top-right-radius: 12px; border-bottom-right-radius: 12px; }
+
+/* --- Campos ------------------------------------------------ */
+
+entry,
+spinbutton,
+searchentry,
+.card entry {
+    border-radius: 12px;
+}
+
+entry:focus-within,
+spinbutton:focus-within {
+    box-shadow: 0 0 0 3px rgba(56, 201, 232, 0.18);
+}
+
+/* --- Cartões, listas e linhas ------------------------------ */
+
+.card,
+list.boxed-list,
+list.rich-list,
+preferencespage > scrolledwindow > viewport > clamp > box > preferencesgroup > box > list,
+.boxed-list {
+    border-radius: 16px;
+}
+
+.card {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28),
+                0 0 0 1px rgba(143, 178, 215, 0.14);
+}
+
+row {
+    transition: background-color 120ms ease;
+}
+
+row:hover {
+    background-color: rgba(56, 201, 232, 0.08);
+}
+
+row:selected,
+row:selected:hover {
+    background-color: rgba(140, 130, 255, 0.30);
+}
+
+/* --- Sidebars: itens em pílula ----------------------------- */
+
+.navigation-sidebar > row,
+.sidebar-pane .navigation-sidebar > row,
+list.navigation-sidebar > row {
+    margin: 2px 8px;
+    border-radius: 12px;
+}
+
+.navigation-sidebar > row:selected {
+    color: @bianco;
+    background-color: rgba(140, 130, 255, 0.30);
+    background-image: linear-gradient(to right,
+                                      rgba(241, 125, 189, 0.24),
+                                      rgba(140, 130, 255, 0.0));
+    box-shadow: inset 3px 0 0 @accent_pink;
+}
+
+.navigation-sidebar > row:hover:not(:selected) {
+    background-color: rgba(56, 201, 232, 0.12);
+}
+
+/* --- Popovers, tooltips, toasts ---------------------------- */
+
+popover.background > contents {
+    border-radius: 16px;
+    border: 1px solid rgba(143, 178, 215, 0.30);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.50);
+}
+
+popover.menu modelbutton {
+    border-radius: 9px;
+}
+
+popover modelbutton:hover {
+    background-color: rgba(140, 130, 255, 0.30);
+}
+
+tooltip.background {
+    border-radius: 10px;
+    border: 1px solid rgba(140, 130, 255, 0.60);
+}
+
+toast {
+    border-radius: 999px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+}
+
+dialog.background,
+window.dialog.csd,
+window.messagedialog.csd,
+window.dialog.background {
+    border-radius: 20px;
+}
+
+/* --- Controles --------------------------------------------- */
+
+progressbar > trough > progress {
+    background-image: linear-gradient(to right,
+                                      @accent_color, @accent_violet 62%, @accent_pink);
+}
+
+scale > trough > highlight {
+    background-image: linear-gradient(to right,
+                                      @accent_color, @accent_violet 60%, @accent_pink);
+}
+
+scale > trough > slider {
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5),
+                0 0 10px rgba(56, 201, 232, 0.30);
+}
+
+switch:checked {
+    box-shadow: 0 0 14px rgba(56, 201, 232, 0.35);
+}
+
+switch > slider {
+    background-color: #FBF7F2;
+}
+
+notebook > header > tabs > tab {
+    border-radius: 12px;
+}
+
+scrollbar slider {
+    border-radius: 999px;
+}
+
+scrollbar slider:hover {
+    background-color: rgba(56, 201, 232, 0.75);
+}
+
+selection,
+entry selection,
+textview text selection {
+    background-color: rgba(140, 130, 255, 0.42);
+    color: @bianco;
+}

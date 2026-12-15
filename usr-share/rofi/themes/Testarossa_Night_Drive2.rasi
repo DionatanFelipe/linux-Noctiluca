@@ -1,0 +1,185 @@
+
+/* ==========================================================
+   TESTAROSSA NIGHT DRIVE
+   MIAMI VICE LUXURY COCKPIT
+   ROFI 2.1.2
+   ========================================================== */
+
+* {
+    font: "Iosevka Nerd Font Medium 11";
+    background-color: transparent;
+    text-color: #DCE7F2;
+}
+
+/* ---------- WINDOW ---------- */
+
+window {
+    transparency: "real";
+    background-color: #101827F2;
+
+    border: 2px;
+    border-color: #38C9E8;
+    border-radius: 17px;
+
+    padding: 4px;
+    width: 920px;
+}
+
+/* ---------- MAIN PANEL ---------- */
+
+mainbox {
+    background-color: #172337E8;
+    border: 1px;
+    border-color: #34465D;
+    border-radius: 13px;
+
+    padding: 18px 22px;
+    spacing: 15px;
+}
+
+/* ---------- SEARCH BAR ---------- */
+
+inputbar {
+    background-color: #142B3BEE;
+
+    border: 2px;
+    border-color: #38C9E8;
+    border-radius: 10px;
+
+    padding: 17px 20px;
+    spacing: 15px;
+}
+
+prompt {
+    background-color: transparent;
+    text-color: #FF7A78;
+}
+
+entry {
+    background-color: transparent;
+    text-color: #FFFFFF;
+    placeholder-color: #8295AD;
+    cursor: text;
+    cursor-color: #55D6D0;
+    cursor-width: 2px;
+}
+
+/* ---------- APPLICATION LIST ---------- */
+
+listview {
+    background-color: transparent;
+    border: 0px;
+
+    padding: 6px;
+    spacing: 9px;
+
+    lines: 10;
+    columns: 1;
+    fixed-height: false;
+    dynamic: true;
+    scrollbar: false;
+}
+
+/* ---------- APPLICATION CARDS ---------- */
+
+element {
+    background-color: #1B2940CC;
+
+    border: 1px;
+    border-color: #34465D;
+    border-radius: 9px;
+
+    padding: 14px 17px;
+    spacing: 17px;
+
+    text-color: #DCE7F2;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: #1B2940CC;
+    text-color: #DCE7F2;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 33px;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    highlight: bold #FFD166;
+}
+
+/* ---------- SELECTED: TURBO DISPLAY ---------- */
+
+element selected.normal {
+    background-color: #24566BEE;
+    background-image: linear-gradient(
+        to right,
+        #24566B,
+        #263B55
+    );
+
+    border: 2px;
+    border-color: #55D6D0;
+    border-radius: 9px;
+
+    text-color: #FFFFFF;
+}
+
+/* ---------- URGENT ---------- */
+
+element normal.urgent,
+element alternate.urgent {
+    background-color: #39202BEE;
+    text-color: #FF9990;
+}
+
+element selected.urgent {
+    background-color: #B93643;
+    border: 2px;
+    border-color: #FF665F;
+    text-color: #FFFFFF;
+}
+
+/* ---------- ACTIVE ---------- */
+
+element normal.active,
+element alternate.active {
+    background-color: #19342FEE;
+    text-color: #A8DDBD;
+}
+
+element selected.active {
+    background-color: #245344;
+    border: 2px;
+    border-color: #63D6A0;
+    text-color: #FFFFFF;
+}
+
+/* ---------- SCROLLBAR ---------- */
+
+scrollbar {
+    background-color: #14233D66;
+    handle-color: #38C9E8;
+    handle-width: 5px;
+    handle-rounded-corners: true;
+}
+
+/* ---------- MESSAGES ---------- */
+
+message {
+    background-color: #172E40EE;
+    border: 1px;
+    border-color: #38C9E8;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+textbox {
+    background-color: transparent;
+    text-color: #DCE7F2;
+}
+

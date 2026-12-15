@@ -1,0 +1,892 @@
+/* =====================================================
+   TESTAROSSA NIGHT DRIVE
+   INSTRUMENT CLUSTER 2.1
+   Italian engineering / Vice City after dark
+   
+       linux-Noctiluca
+   ===================================================== */
+
+/* =====================================================
+   WORKSPACES — SELETORES DE MARCHA
+   ===================================================== */
+
+#workspaces {
+    margin: 4px 8px 4px 10px;
+    padding: 2px 5px;
+    background: #172337;
+    border: 1px solid #34465D;
+    border-radius: 5px;
+}
+
+#workspaces button {
+    color: #8295AD;
+    background: transparent;
+    padding: 0 11px;
+    margin: 1px 2px;
+    border-radius: 3px;
+    border: 0;
+    transition: background-color 180ms ease,
+                color 180ms ease;
+}
+
+#workspaces button:hover {
+    color: #F1EAF5;
+    background: #304B68;
+}
+
+/* Ativo */
+
+#workspaces button.focused {
+    color: #101827;
+    background: #DCEBFA;
+    border-bottom: 3px solid #38C9E8;
+    border-radius: 3px;
+}
+
+#workspaces button.focused label {
+    color: #101827;
+}
+
+#workspaces button.focused:hover {
+    color: #101827;
+    background: #FFFFFF;
+}
+
+/* Urgente — Rosso Corsa */
+
+#workspaces button.urgent,
+#workspaces button.urgent label,
+#workspaces button.focused.urgent,
+#workspaces button.focused.urgent label {
+    color: #FFFFFF;
+    background: #542B3B;
+    border: 1px solid #FF665F;
+    border-bottom: 2px solid #FF665F;
+}
+
+#workspaces button.urgent:hover,
+#workspaces button.urgent:hover label {
+    color: #FFFFFF;
+    background: #63334D;
+    border-color: #FF8A86;
+}
+
+/* =====================================================
+   WINDOW — DISPLAY PRINCIPAL
+   ===================================================== */
+
+#window {
+    min-height: 27px;
+    min-width: 160px;
+
+    color: #F1EAF5;
+    background: linear-gradient(
+        145deg,
+        #253752,
+        #1B2940 65%,
+        #172337
+    );
+
+    border: 1px solid #536987;
+    border-left: 3px solid #8C82FF;
+    border-bottom: 2px solid #38C9E8;
+
+    border-radius: 5px;
+    padding: 0 20px;
+    margin: 3px 10px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: background-color 180ms ease,
+                color 180ms ease,
+                border-color 180ms ease;
+}
+
+#window:hover {
+    color: #FFFFFF;
+    background: linear-gradient(
+        145deg,
+        #304B68,
+        #253752
+    );
+
+    border-color: #8C82FF;
+    border-left-color: #F17DBD;
+    border-bottom-color: #38C9E8;
+    
+}
+
+#window.urgent {
+    color: #FFFFFF;
+    background: #39202B;
+
+    border: 1px solid #914A59;
+    border-left: 3px solid #FF665F;
+    border-bottom: 2px solid #F17DBD;
+
+    border-radius: 5px;
+}
+
+#window.urgent:hover {
+    background: #542B3B;
+    border-color: #F17DBD;
+    border-left-color: #FFB454;
+    border-bottom-color: #FF8A86;
+}
+
+/* =====================================================
+   BASE — INSTRUMENTOS
+   ===================================================== */
+
+#cpu,
+#memory,
+#temperature,
+#battery,
+
+#backlight,
+#network {
+    min-height: 26px;
+    padding: 0 13px;
+    margin: 5px 3px;
+
+    border: 1px solid #34465D;
+    border-top-width: 3px;
+    border-radius: 5px;
+
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    font-weight: 700;
+
+    transition:
+        background-color 180ms ease,
+        color 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+#pulseaudio  {
+    min-height: 26px;
+    padding: 0 13px;
+    margin: 5px 3px;
+
+    border: 1px solid #34465D;
+    border-top-width: 3px;
+    border-radius: 5px;
+
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    font-weight: 700;
+
+    transition:
+        background-color 180ms ease,
+        color 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+/* =====================================================
+   CPU — ENGINE PERFORMANCE
+   ===================================================== */
+
+#cpu {
+    color: #70E2F5;
+    background: linear-gradient(
+        145deg,
+        #1B354B,
+        #172B3D
+    );
+
+    border-color: #344F68;
+    border-top-color: #38C9E8;
+    border-bottom-color: #304B68;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.045),
+        0 2px 5px rgba(0,0,0,0.20);
+}
+
+#cpu:hover {
+    color: #D1F8FF;
+    background: linear-gradient(
+        145deg,
+        #24546A,
+        #1B354B
+    );
+
+    border-color: #38C9E8;
+    border-top-color: #A4F2FF;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.08),
+        0 0 8px rgba(56,201,232,0.14);
+}
+
+/* =====================================================
+   MEMORY — SYSTEM RESERVE
+   ===================================================== */
+
+#memory {
+    color: #C2B5FF;
+    background: linear-gradient(
+        145deg,
+        #302C52,
+        #211F3B
+    );
+
+    border-color: #514879;
+    border-top-color: #8C82FF;
+    border-bottom-color: #514879;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.04),
+        0 2px 5px rgba(0,0,0,0.20);
+}
+
+#memory:hover {
+    color: #E6DEFF;
+    background: linear-gradient(
+        145deg,
+        #40396B,
+        #302C52
+    );
+
+    border-color: #8C82FF;
+    border-top-color: #D0C5FF;
+
+    box-shadow: 0 0 8px rgba(140,130,255,0.15);
+}
+
+
+
+/* =====================================================
+   TEMPERATURE —     POLAR CHROME
+   ===================================================== */
+
+#temperature {
+    color: #DCE6F4;
+
+    background: linear-gradient(
+        145deg,
+        #384455,
+        #222D3B
+    );
+
+    border-color: #64778F;
+    border-top-color: #B8C9DF;
+    border-bottom-color: #45566B;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.07),
+        0 2px 5px rgba(0,0,0,0.20);
+
+    transition:
+        color 180ms ease,
+        background 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+#temperature:hover {
+    color: #FFFFFF;
+
+    background: linear-gradient(
+        145deg,
+        #4B5C72,
+        #303D50
+    );
+
+    border-color: #9AADC5;
+    border-top-color: #E5F1FF;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.12),
+        0 0 8px rgba(184,201,223,0.20);
+}
+
+
+/* =====================================================
+   TEMPERATURE — ROSSO CORSA
+   ENGINE OVERHEAT / SOLID WARNING
+   ===================================================== */
+
+#temperature.critical {
+    color: #FFFFFF;
+
+    background: #57232F;
+
+    border-color: #C64C5A;
+    border-top-color: #FF7779;
+    border-bottom-color: #A93849;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.10),
+        0 2px 5px rgba(0,0,0,0.25),
+        0 0 9px rgba(255,75,85,0.28);
+
+    transition:
+        color 180ms ease,
+        background 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+
+/* =====================================================
+   BATTERY — ENERGY RESERVOIR
+   VICE CITY / TESTAROSSA BIANCO
+   80's AUTOMOTIVE INSTRUMENTATION
+   ===================================================== */
+
+#battery {
+    color: #A8DDBD;
+    background: linear-gradient(
+        145deg,
+        #245044,
+        #19342F
+    );
+
+    border-color: #386A57;
+    border-top-color: #63D6A0;
+    border-bottom-color: #386A57;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.04),
+        0 2px 5px rgba(0,0,0,0.20);
+
+    transition:
+        color 180ms ease,
+        background 180ms ease,
+        border-color 180ms ease;
+}
+
+#battery:hover {
+    color: #D2FFE3;
+    background: linear-gradient(
+        145deg,
+        #306B55,
+        #245044
+    );
+
+    border-color: #63D6A0;
+    border-top-color: #A8F5C7;
+}
+
+/* MID ENERGY — COOL BLUE */
+
+#battery.bat2 {
+    color: #B5C9D8;
+    background: linear-gradient(
+        145deg,
+        #263B55,
+        #192638
+    );
+
+    border-color: #405773;
+    border-top-color: #8295AD;
+}
+
+
+#battery.charging,
+#battery.plugged {
+    color: #F3C0B5;
+
+    background: linear-gradient(
+        145deg,
+        #49303A,
+        #2D222C
+    );
+
+    border-color: #805365;
+    border-top-color: #E99A86;
+    border-bottom-color: #684052;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.06),
+        0 2px 5px rgba(0,0,0,0.20),
+        0 0 6px rgba(233,154,134,0.12);
+
+    transition:
+        color 180ms ease,
+        background 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+#battery.charging:hover,
+#battery.plugged:hover {
+    color: #FFF0E9;
+
+    background: linear-gradient(
+        145deg,
+        #63404F,
+        #49303A
+    );
+
+    border-color: #B77982;
+    border-top-color: #FFC0AC;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.10),
+        0 0 9px rgba(233,154,134,0.22);
+  
+}
+
+
+/* LOW ENERGY — CAUTION */
+
+#battery.warning:not(.charging):not(.plugged) {
+    color: #FFD18B;
+
+    border-top-color: #FFB454;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.04),
+        0 0 5px rgba(255,180,84,0.16);
+}
+
+/* =====================================================
+   CRITICAL — LOW VOLTAGE WARNING
+   ===================================================== */
+
+@keyframes battery-critical-pulse {
+    0% {
+        color: #FFFFFF;
+        background: linear-gradient(
+            145deg,
+            #542B3B,
+            #39202B
+        );
+
+        border-color: #914A59;
+        border-top-color: #FF665F;
+
+        box-shadow:
+            inset 0 1px 0 rgba(255,255,255,0.06),
+            0 0 3px rgba(255,70,80,0.15);
+    }
+
+    50% {
+        color: #FFB8B4;
+        background: linear-gradient(
+            145deg,
+            #783443,
+            #54202F
+        );
+
+        border-color: #D65B64;
+        border-top-color: #FFAAA0;
+
+        box-shadow:
+            inset 0 1px 0 rgba(255,255,255,0.10),
+            0 0 9px rgba(255,70,80,0.42);
+    }
+
+    100% {
+        color: #FFFFFF;
+        background: linear-gradient(
+            145deg,
+            #542B3B,
+            #39202B
+        );
+
+        border-color: #914A59;
+        border-top-color: #FF665F;
+
+        box-shadow:
+            inset 0 1px 0 rgba(255,255,255,0.06),
+            0 0 3px rgba(255,70,80,0.15);
+    }
+}
+
+#battery.critical:not(.charging):not(.plugged) {
+    animation: battery-critical-pulse 1.6s ease-in-out infinite;
+}
+
+/* =====================================================
+   END OF ENERGY RESERVOIR
+   ===================================================== */
+
+/* =====================================================
+   AUDIO — SOUND SYSTEM
+   ===================================================== */
+
+#pulseaudio {
+    color: #F3A8D0;
+    background: linear-gradient(
+        145deg,
+        #35243A,
+        #211F3B
+    );
+
+    border-color: #68476C;
+    border-top-color: #F17DBD;
+    border-bottom-color: #68476C;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.05),
+        0 2px 5px rgba(0,0,0,0.20);
+}
+
+#pulseaudio:hover {
+    color: #FFD0E9;
+    background: linear-gradient(
+        145deg,
+        #493252,
+        #35243A
+    );
+
+    border-color: #F17DBD;
+    border-top-color: #FFB5D8;
+
+    box-shadow: 0 0 8px rgba(241,125,189,0.16);
+}
+
+#pulseaudio.muted {
+    color: #8295AD;
+    background: #1B2940;
+    border-color: #34465D;
+    border-top-color: #53657B;
+}
+
+
+
+/* =====================================================
+   BACKLIGHT 
+   ===================================================== */
+
+#backlight {
+    color: #FFD0AD;
+
+    background: linear-gradient(
+        145deg,
+        #493329,
+        #2D211D
+    );
+
+    border-color: #80543D;
+    border-top-color: #E99A62;
+    border-bottom-color: #68432F;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.05),
+        0 2px 5px rgba(0,0,0,0.20);
+}
+
+#backlight:hover {
+    color: #FFF0E4;
+
+    background: linear-gradient(
+        145deg,
+        #634332,
+        #493329
+    );
+
+    border-color: #C17A50;
+    border-top-color: #FFC096;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.09),
+        0 0 8px rgba(233,154,98,0.20);
+}
+
+/* =====================================================
+   NETWORK — COMMUNICATION SYSTEM
+   ===================================================== */
+
+#network {
+    color: #8EDDF2;
+    background: linear-gradient(
+        145deg,
+        #20445A,
+        #172E40
+    );
+
+    border-color: #365C73;
+    border-top-color: #38C9E8;
+    border-bottom-color: #365C73;
+}
+
+#network:hover {
+    color: #C4F5FF;
+    background: linear-gradient(
+        145deg,
+        #285873,
+        #20445A
+    );
+
+    border-color: #38C9E8;
+    border-top-color: #A4F2FF;
+
+    box-shadow: 0 0 8px rgba(56,201,232,0.15);
+}
+
+#network.disconnected {
+    color: #FF8A86;
+    background: linear-gradient(
+        145deg,
+        #542B3B,
+        #39202B
+    );
+
+    border-color: #914A59;
+    border-top-color: #FF665F;
+}
+
+/* =====================================================
+   SECONDARY INSTRUMENTS
+   ===================================================== */
+
+#idle_inhibitor,
+#language,
+#tray,
+#scratchpad,
+#keyboard-state {
+    min-height: 25px;
+    padding: 0 10px;
+    margin: 5px 2px;
+
+    color: #AFC2D6;
+    background: linear-gradient(
+        145deg,
+        #263B55,
+        #192638
+    );
+
+    border: 1px solid #34465D;
+    border-bottom: 2px solid #536987;
+    border-radius: 5px;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    transition: all 180ms ease;
+}
+
+#idle_inhibitor:hover,
+#language:hover,
+#tray:hover,
+#scratchpad:hover,
+#keyboard-state:hover {
+    color: #E2EDFA;
+    background: #304B68;
+    border-color: #536987;
+    border-bottom-color: #38C9E8;
+}
+
+#keyboard-state label.capslock.locked {
+    color: #FFB5D8;
+}
+/* =====================================================
+   IDLE INHIBITOR — ENGINE HOLD
+   BURNT TITANIUM / COPPER NEON
+   ===================================================== */
+
+#idle_inhibitor {
+    color: #AFC2D6;
+
+    background: linear-gradient(
+        145deg,
+        #263B55,
+        #192638
+    );
+
+    border: 1px solid #34465D;
+    border-bottom: 2px solid #536987;
+    border-radius: 5px;
+
+    transition:
+        color 180ms ease,
+        background 180ms ease,
+        border-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+/* NORMAL HOVER */
+
+#idle_inhibitor:hover {
+    color: #E2EDFA;
+
+    background: linear-gradient(
+        145deg,
+        #304B68,
+        #263B55
+    );
+
+    border-color: #536987;
+    border-bottom-color: #38C9E8;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.06),
+        0 0 7px rgba(56,201,232,0.12);
+}
+
+/* ACTIVATED — ENGINE HOLD */
+
+/* =====================================================
+   IDLE INHIBITOR — ELECTRIC CYAN
+   ACTIVE CIRCUIT / NIGHT DRIVE
+   ===================================================== */
+
+#idle_inhibitor.activated {
+    color: #A4F2FF;
+
+    background: linear-gradient(
+        145deg,
+        #1B4055,
+        #172B3D
+    );
+
+    border-color: #386A80;
+    border-top: 3px solid #38C9E8;
+    border-bottom: 2px solid #38C9E8;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.07),
+        0 2px 5px rgba(0,0,0,0.20),
+        0 0 5px rgba(56,201,232,0.12);
+}
+
+/* ACTIVATED HOVER */
+
+#idle_inhibitor.activated:hover {
+    color: #FFFFFF;
+
+    background: linear-gradient(
+        145deg,
+        #285873,
+        #20445A
+    );
+
+    border-color: #38C9E8;
+    border-top-color: #A4F2FF;
+    border-bottom-color: #A4F2FF;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.12),
+        0 0 9px rgba(56,201,232,0.28);
+}
+/* =====================================================
+   MEDIA — ENTERTAINMENT CONSOLE
+   ===================================================== */
+
+#custom-media {
+    min-height: 27px;
+    padding: 0 15px;
+    margin: 5px 6px;
+
+    color: #F3A8D0;
+    background: linear-gradient(
+        145deg,
+        #35243A,
+        #211F3B
+    );
+
+    border: 1px solid #68476C;
+    border-left: 3px solid #F17DBD;
+    border-bottom: 2px solid #8C82FF;
+    border-radius: 5px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.04),
+        0 2px 5px rgba(0,0,0,0.20);
+}
+
+#custom-media:hover {
+    border-color: #F17DBD;
+    border-left-color: #FFB454;
+    border-bottom-color: #38C9E8;
+
+    box-shadow: 0 0 8px rgba(241,125,189,0.15);
+}
+
+/* =====================================================
+   CLOCK — CENTRAL INSTRUMENT
+   ===================================================== */
+
+#clock {
+    color: #FFFFFF;
+
+    background: linear-gradient(
+        145deg,
+        #493252,
+        #30243C 65%,
+        #241D32
+    );
+
+    border: 1px solid #8C82FF;
+    border-bottom: 3px solid #F17DBD;
+
+    padding: 0 17px;
+    margin: 3px 8px;
+    border-radius: 4px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.06),
+        0 2px 5px rgba(0,0,0,0.20);
+
+    transition: background-color 180ms ease,
+                border-color 180ms ease,
+                color 180ms ease,
+                box-shadow 180ms ease;
+}
+
+#clock:hover {
+    color: #FFFFFF;
+
+    background: linear-gradient(
+        145deg,
+        #594064,
+        #493252
+    );
+
+    border-color: #B5A0FF;
+    border-bottom-color: #FFB5D8;
+
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.08),
+        0 0 9px rgba(241,125,189,0.16);
+}
+
+/* POWER — ROSSO CORSA */
+
+#custom-power {
+    color: #FF8A86;
+    background: #35212B;
+    border: 1px solid #914A59;
+    border-left: 2px solid #FF665F;
+    padding: 2px 9px;
+    margin: 4px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    transition: all 180ms ease;
+}
+
+/* Hover direto ou pelo elemento pai */
+#custom-power:hover,
+*:hover > #custom-power {
+    color: #FFFFFF;
+    background: #542B3B;
+    border-color: #F17DBD;
+    border-left: 2px solid #FFB454;
+}
+
+/* Clique */
+#custom-power:active,
+*:active > #custom-power {
+    color: #FFFFFF;
+    background: #20445A;
+    border-color: #38C9E8;
+    border-left: 2px solid #38C9E8;
+}
+
+
+
