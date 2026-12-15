@@ -17,7 +17,7 @@
 
 O Noctiluca nasceu de uma sequência de inspirações que começou com o contato com GTA VI. As cores, as músicas de fundo, as missões e a atmosfera do jogo despertaram referências que lembravam Scarface, trazendo outra camada de inspiração para a ideia.
 
-A isso se juntou a atmosfera das corridas e da cultura automotiva de + Velozes + Furiosos 2, em especial, e a imagem de uma Ferrari Testarossa branca.
+A isso se juntou a atmosfera das corridas e da cultura automotiva de + Velozes + Furiosos, em especial, e a imagem de uma Ferrari Testarossa branca.
 
 A junção de todas essas referências, cada uma contribuindo de uma maneira diferente, acabou dando origem à identidade visual do Noctiluca e à criação deste tema para Sway Linux.
 
@@ -468,7 +468,7 @@ linux-Noctiluca/
 
 Noctiluca was born from a series of inspirations that began with experiencing GTA VI. The game's colors, background music, missions, and overall atmosphere brought to mind references to Scarface, adding another layer of inspiration to the idea.
 
-This was combined with the racing atmosphere and automotive culture of + Fast & Furious 2 in particular, along with the image of a white Ferrari Testarossa.
+This was combined with the racing atmosphere and automotive culture of 2Fast 2Furious in particular, along with the image of a white Ferrari Testarossa.
 
 The combination of all these references, each contributing something different, eventually gave rise to Noctiluca's visual identity and the creation of this theme for Sway Linux.
 
@@ -922,7 +922,7 @@ linux-Noctiluca/
 
 Noctiluca nació de una serie de inspiraciones que comenzó con el contacto con GTA VI. Los colores, la música de fondo, las misiones y la atmósfera general del juego despertaron referencias que recordaban a Scarface, aportando otra capa de inspiración a la idea.
 
-A esto se sumó la atmósfera de las carreras y la cultura automovilística de + Fast & Furious 2, en particular, junto con la imagen de un Ferrari Testarossa blanco.
+A esto se sumó la atmósfera de las carreras y la cultura automovilística de  "todo gas 2", "+Rápido +Furioso"(2 fast 2 furious). en particular, junto con la imagen de un Ferrari Testarossa blanco.
 
 La combinación de todas estas referencias, cada una aportando algo diferente, terminó dando origen a la identidad visual de Noctiluca y a la creación de este tema para Sway Linux.
 
