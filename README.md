@@ -1,7 +1,7 @@
 
 <p align="center">
   <!-- ADICIONE AQUI O PREVIEW PRINCIPAL -->
-  <img src="Captura/logoLN.jpg" width="100%" alt="Noctiluca Desktop">
+  <img src="Captura/logoLN-rounded.png" width="100%" alt="Noctiluca Desktop">
 </p>
 
 
