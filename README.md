@@ -506,7 +506,7 @@ The combination of all these references, each contributing something different, 
 
 <p align="center">
   <!-- ADD THE MAIN PREVIEW HERE -->
-  <img src="Captura/2026-12-15T18:16:45,249467120-03:00.png" width="100%" alt="Noctiluca Desktop">
+  <img src="Captura/EN.png" width="100%" alt="Noctiluca Desktop">
 </p>
 
 ## Sway and Waybar
@@ -625,7 +625,7 @@ swaymsg reload
 
 ## 4. Waybar
 
-The configuration files are located in `config/waybar/`:
+The configuration files are located in `config/waybar-EN/`:
 
 - `config`
 - `style.css`
@@ -635,8 +635,8 @@ Copy the files:
 ```bash
 mkdir -p ~/.config/waybar
 
-cp config/waybar/config ~/.config/waybar/
-cp config/waybar/style.css ~/.config/waybar/
+cp config/waybar-EN/config ~/.config/waybar/
+cp config/waybar-EN/style.css ~/.config/waybar/
 ```
 
 To start Waybar manually:
@@ -960,7 +960,7 @@ La combinación de todas estas referencias, cada una aportando algo diferente, t
 
 <p align="center">
   <!-- AÑADE AQUÍ LA VISTA PREVIA PRINCIPAL -->
-  <img src="Captura/2026-12-15T18:16:45,249467120-03:00.png" width="100%" alt="Escritorio Noctiluca">
+  <img src="Captura/ES.png" width="100%" alt="Escritorio Noctiluca">
 </p>
 
 ## Sway y Waybar
@@ -1079,7 +1079,7 @@ swaymsg reload
 
 ## 4. Waybar
 
-Los archivos de configuración se encuentran en `config/waybar/`:
+Los archivos de configuración se encuentran en `config/waybar-ES/`:
 
 - `config`
 - `style.css`
@@ -1089,8 +1089,8 @@ Copia los archivos:
 ```bash
 mkdir -p ~/.config/waybar
 
-cp config/waybar/config ~/.config/waybar/
-cp config/waybar/style.css ~/.config/waybar/
+cp config/waybar-ES/config ~/.config/waybar/
+cp config/waybar-ES/style.css ~/.config/waybar/
 ```
 
 Para iniciar Waybar manualmente:
