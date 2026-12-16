@@ -6,8 +6,7 @@
 # ==========================================================
 
 # ---------- BACKGROUND ----------
-
-image="$HOME/img/wallpaper/ferrari-testarossa-1986-car-auto-1002.jpg"
+image=$HOME/.config/swaylock/ferrari-testarossa-1986-car-auto-1002.jpg
 scaling=fill
 
 # ---------- TYPOGRAPHY ----------
