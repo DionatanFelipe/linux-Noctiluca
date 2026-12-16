@@ -1,5 +1,13 @@
-# Português (Brasil) / English /  Español
 
+<p align="center">
+  <!-- ADICIONE AQUI O PREVIEW PRINCIPAL -->
+  <img src="Captura/logoLN.jpg" width="100%" alt="Noctiluca Desktop">
+</p>
+
+
+
+
+# Português (Brasil) / English /  Español
 # PT-BR
 --------------------------------------------------------------
 
