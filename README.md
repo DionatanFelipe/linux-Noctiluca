@@ -94,6 +94,9 @@ A junção de todas essas referências, cada uma contribuindo de uma maneira dif
   <!-- ADICIONE AQUI OS PREVIEWS -->
   <img src="Captura/2026-12-15T12:36:44,262168660-03:00.png" width="100%" alt="GTK3">
   <img src="Captura/2026-12-15T13:33:18,419665987-03:00.png" width="100%" alt="GTK4">
+  
+  <img src="Captura/copiar.jpg" width="45%" alt="carregando">
+
 </p>
 
 ## Foot, Dunst, Swaylock e Gnome Text Editor
@@ -609,9 +612,12 @@ The combination of all these references, each contributing something different, 
 ## GTK3 and GTK4
 
 <p align="center">
-  <!-- ADD THE PREVIEWS HERE -->
+  <!-- ADICIONE AQUI OS PREVIEWS -->
   <img src="Captura/2026-12-15T12:36:44,262168660-03:00.png" width="100%" alt="GTK3">
   <img src="Captura/2026-12-15T13:33:18,419665987-03:00.png" width="100%" alt="GTK4">
+  
+  <img src="Captura/copiar.jpg" width="45%" alt="carregando">
+
 </p>
 
 ## Foot, Dunst, Swaylock and Gnome Text Editor
@@ -1127,10 +1133,14 @@ La combinación de todas estas referencias, cada una aportando algo diferente, t
 ## GTK3 y GTK4
 
 <p align="center">
-  <!-- AÑADE AQUÍ LAS VISTAS PREVIAS -->
+  <!-- ADICIONE AQUI OS PREVIEWS -->
   <img src="Captura/2026-12-15T12:36:44,262168660-03:00.png" width="100%" alt="GTK3">
   <img src="Captura/2026-12-15T13:33:18,419665987-03:00.png" width="100%" alt="GTK4">
+  
+  <img src="Captura/copiar.jpg" width="45%" alt="carregando">
+
 </p>
+
 ## Foot, Dunst, Swaylock y Gnome Text Editor
 
 <p align="center">
