@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<style-scheme id="testarossa-night-drive"
+              name="Testarossa Night Drive"
+              version="1.0">
+
+  <author>Testarossa Night Drive</author>
+  <description>Vice City neon, Ferrari Testarossa and Bianco instrumentation.</description>
+
+  <!-- ===================================== -->
+  <!-- COLOR PALETTE -->
+  <!-- ===================================== -->
+
+  <color name="bg-deep"       value="#0B111D"/>
+  <color name="bg-dark"       value="#101827"/>
+  <color name="bg-base"       value="#172337"/>
+  <color name="bg-surface"    value="#1B2940"/>
+  <color name="bg-elevated"   value="#253752"/>
+  <color name="bg-hover"      value="#304B68"/>
+
+  <color name="bianco"        value="#F1EAF5"/>
+  <color name="white"         value="#FBF7F2"/>
+  <color name="text-dim"      value="#AFC2D6"/>
+  <color name="text-muted"    value="#8295AD"/>
+  <color name="text-disabled" value="#64758C"/>
+
+  <color name="cyan"          value="#38C9E8"/>
+  <color name="cyan-light"    value="#8EDDF2"/>
+  <color name="cyan-dark"     value="#24566B"/>
+
+  <color name="violet"        value="#8C82FF"/>
+  <color name="violet-light"  value="#B5A0FF"/>
+  <color name="pink"          value="#F17DBD"/>
+  <color name="pink-light"    value="#F3A8D0"/>
+
+  <color name="rosso"         value="#FF665F"/>
+  <color name="rosso-dark"    value="#B81F36"/>
+  <color name="amber"         value="#FFB454"/>
+  <color name="copper"        value="#E99A86"/>
+  <color name="green"         value="#63D6A0"/>
+
+  <color name="chrome"        value="#DCEBFA"/>
+  <color name="line"          value="#34465D"/>
+
+  <!-- ===================================== -->
+  <!-- GLOBAL EDITOR -->
+  <!-- ===================================== -->
+
+  <style name="text"
+         background="bg-dark"
+         foreground="bianco"/>
+
+  <style name="selection"
+         background="violet"
+         foreground="white"/>
+
+  <style name="cursor"
+         background="cyan"
+         bold="true"/>
+
+  <style name="current-line"
+         background="bg-base"/>
+
+  <style name="current-line-number"
+         background="bg-base"
+         foreground="cyan"
+         bold="true"/>
+
+  <style name="line-numbers"
+         background="bg-dark"
+         foreground="text-muted"/>
+
+  <style name="draw-spaces"
+         foreground="line"/>
+
+  <style name="background-pattern"
+         background="bg-base"/>
+
+  <style name="map-overlay"
+         background="bg-elevated"/>
+
+  <!-- ===================================== -->
+  <!-- BRACKET MATCHING -->
+  <!-- ===================================== -->
+
+  <style name="bracket-match"
+         background="cyan-dark"
+         foreground="white"
+         bold="true"/>
+
+  <style name="bracket-mismatch"
+         background="rosso-dark"
+         foreground="white"
+         bold="true"/>
+
+  <!-- ===================================== -->
+  <!-- SEARCH -->
+  <!-- ===================================== -->
+
+  <style name="search-match"
+         background="amber"
+         foreground="bg-dark"
+         bold="true"/>
+
+  <style name="quick-highlight-match"
+         background="violet"/>
+
+  <style name="search-shadow"
+         background="#33000000"/>
+
+  <style name="misspelled-match"
+         foreground="rosso"
+         underline="error"/>
+
+  <!-- ===================================== -->
+  <!-- COMMENTS — TITANIUM -->
+  <!-- ===================================== -->
+
+  <style name="def:comment"
+         foreground="text-muted"
+         italic="true"/>
+
+  <style name="def:shebang"
+         foreground="pink"
+         bold="true"/>
+
+  <style name="def:doc-comment-element"
+         foreground="cyan-light"
+         bold="true"/>
+
+  <!-- ===================================== -->
+  <!-- STRINGS — ELECTRIC GREEN -->
+  <!-- ===================================== -->
+
+  <style name="def:string"
+         foreground="green"/>
+
+  <style name="def:special-char"
+         foreground="amber"
+         bold="true"/>
+
+  <style name="def:special-constant"
+         foreground="copper"
+         bold="true"/>
+
+  <style name="def:boolean"
+         foreground="pink"
+         bold="true"/>
+
+  <!-- ===================================== -->
+  <!-- KEYWORDS — VICE CITY VIOLET -->
+  <!-- ===================================== -->
+
+  <style name="def:keyword"
+         foreground="violet"
+         bold="true"/>
+
+  <style name="def:statement"
+         foreground="violet-light"
+         bold="true"/>
+
+  <style name="def:builtin"
+         foreground="cyan-light"
+         bold="true"/>
+
+  <style name="def:operator"
+         foreground="chrome"/>
+
+  <style name="def:variable"
+         foreground="bianco"/>
+
+  <!-- ===================================== -->
+  <!-- NUMBERS — AMBER -->
+  <!-- ===================================== -->
+
+  <style name="def:number"
+         foreground="amber"/>
+
+  <style name="def:floating-point"
+         foreground="amber"/>
+
+  <style name="def:constant"
+         foreground="copper"
+         bold="true"/>
+
+  <!-- ===================================== -->
+  <!-- IDENTIFIERS — IGNITION CYAN -->
+  <!-- ===================================== -->
+
+  <style name="def:identifier"
+         foreground="bianco"/>
+
+  <style name="def:function"
+         foreground="cyan"
+         bold="true"/>
+
+  <style name="def:type"
+         foreground="pink"
+         bold="true"/>
+
+  <style name="def:preprocessor"
+         foreground="pink"/>
+
+  <!-- ===================================== -->
+  <!-- MARKUP -->
+  <!-- ===================================== -->
+
+  <style name="def:emphasis"
+         foreground="pink"
+         italic="true"/>
+
+  <style name="def:strong-emphasis"
+         foreground="white"
+         bold="true"/>
+
+  <style name="def:inline-code"
+         foreground="cyan"/>
+
+  <style name="def:insertion"
+         foreground="green"
+         underline="single"/>
+
+  <style name="def:deletion"
+         foreground="rosso"
+         strikethrough="true"/>
+
+  <style name="def:link-text"
+         foreground="cyan"
+         underline="true"/>
+
+  <style name="def:link-symbol"
+         foreground="violet"
+         bold="true"/>
+
+  <style name="def:link-destination"
+         foreground="text-muted"
+         italic="true"
+         underline="true"/>
+
+  <style name="def:heading"
+         foreground="pink"
+         bold="true"/>
+
+  <style name="def:thematic-break"
+         foreground="violet"/>
+
+  <style name="def:preformatted-section"
+         foreground="cyan"/>
+
+  <style name="def:list-marker"
+         foreground="amber"
+         bold="true"/>
+
+  <!-- ===================================== -->
+  <!-- DIAGNOSTICS — ROSSO CORSA -->
+  <!-- ===================================== -->
+
+  <style name="def:error"
+         foreground="white"
+         background="rosso-dark"
+         bold="true"/>
+
+  <style name="def:warning"
+         foreground="amber"
+         bold="true"/>
+
+  <style name="def:note"
+         foreground="cyan"
+         bold="true"/>
+
+  <style name="diagnostician::deprecated"
+         underline="error"
+         underline-color="text-muted"/>
+
+  <style name="diagnostician::unused"
+         underline="error"
+         underline-color="violet"/>
+
+  <style name="diagnostician::error"
+         underline="error"
+         underline-color="rosso"/>
+
+  <style name="diagnostician::warning"
+         underline="error"
+         underline-color="amber"/>
+
+  <style name="diagnostician::note"
+         underline="error"
+         underline-color="cyan"/>
+
+  <!-- ===================================== -->
+  <!-- C LANGUAGE -->
+  <!-- ===================================== -->
+
+  <style name="c:comment"
+         foreground="text-muted"/>
+
+  <style name="c:preprocessor"
+         foreground="pink"/>
+
+  <style name="c:boolean"
+         foreground="pink"/>
+
+  <style name="c:keyword"
+         foreground="violet"
+         bold="true"/>
+
+  <style name="c:string"
+         foreground="green"/>
+
+  <style name="c:included-file"
+         foreground="amber"/>
+
+  <style name="c:storage-class"
+         foreground="violet"
+         bold="true"/>
+
+  <style name="c:type"
+         foreground="pink"
+         bold="true"/>
+
+  <style name="c:macro-name"
+         foreground="cyan"/>
+
+  <style name="c:enum-name"
+         foreground="copper"/>
+
+  <!-- ===================================== -->
+  <!-- DIFF -->
+  <!-- ===================================== -->
+
+  <style name="diff:added-line"
+         foreground="green"/>
+
+  <style name="diff:removed-line"
+         foreground="rosso"/>
+
+  <style name="diff:changed-line"
+         foreground="cyan"/>
+
+  <style name="diff:diff-file"
+         foreground="pink"
+         bold="true"/>
+
+  <style name="diff:location"
+         foreground="violet"/>
+
+  <style name="diff:special-case"
+         foreground="amber"
+         bold="true"/>
+
+  <style name="diff:ignore"
+         foreground="text-muted"/>
+
+  <style name="gutter:added-line"
+         foreground="green"/>
+
+  <style name="gutter:changed-line"
+         foreground="amber"/>
+
+  <style name="gutter:removed-line"
+         foreground="rosso"/>
+
+  <!-- ===================================== -->
+  <!-- JAVASCRIPT -->
+  <!-- ===================================== -->
+
+  <style name="js:built-in-constructor"
+         foreground="pink"/>
+
+  <style name="js:keyword"
+         foreground="violet"
+         bold="true"/>
+
+  <style name="js:string"
+         foreground="green"/>
+
+  <style name="js:template-literal"
+         foreground="green"/>
+
+  <style name="js:built-in-function"
+         foreground="cyan"
+         bold="true"/>
+
+  <style name="js:built-in-method"
+         foreground="cyan"/>
+
+  <!-- ===================================== -->
+  <!-- PYTHON -->
+  <!-- ===================================== -->
+
+  <style name="python:keyword"
+         foreground="violet"
+         bold="true"/>
+
+  <style name="python:string"
+         foreground="green"/>
+
+  <style name="python:comment"
+         foreground="text-muted"
+         italic="true"/>
+
+  <style name="python:function-name"
+         foreground="cyan"
+         bold="true"/>
+
+  <style name="python:decorator"
+         foreground="pink"/>
+
+  <style name="python:module"
+         foreground="amber"/>
+
+  <!-- ===================================== -->
+  <!-- SHELL -->
+  <!-- ===================================== -->
+
+  <style name="sh:comment"
+         foreground="text-muted"
+         italic="true"/>
+
+  <style name="sh:string"
+         foreground="green"/>
+
+  <style name="sh:variable"
+         foreground="cyan"/>
+
+  <style name="sh:keyword"
+         foreground="violet"
+         bold="true"/>
+
+  <style name="sh:command"
+         foreground="cyan"
+         bold="true"/>
+
+  <style name="sh:others"
+         foreground="bianco"/>
+
+  <!-- ===================================== -->
+  <!-- XML / HTML -->
+  <!-- ===================================== -->
+
+  <style name="xml:comment"
+         foreground="text-muted"
+         italic="true"/>
+
+  <style name="xml:attribute-name"
+         foreground="amber"/>
+
+  <style name="xml:attribute-value"
+         foreground="green"/>
+
+  <style name="xml:element-name"
+         foreground="rosso"
+         bold="true"/>
+
+  <style name="xml:tag-match"
+         background="cyan-dark"/>
+
+  <!-- ===================================== -->
+  <!-- LATEX -->
+  <!-- ===================================== -->
+
+  <style name="latex:command"
+         foreground="cyan"
+         bold="true"/>
+
+  <style name="latex:include"
+         foreground="pink"/>
+
+</style-scheme>
+
