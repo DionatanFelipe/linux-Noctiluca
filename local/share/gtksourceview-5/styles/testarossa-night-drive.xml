@@ -41,6 +41,10 @@
 
   <color name="chrome"        value="#DCEBFA"/>
   <color name="line"          value="#34465D"/>
+  
+  <color name="selection-bg" value="#34516A"/>
+  <color name="selection-fg" value="#FBF7F2"/>
+  
 
   <!-- ===================================== -->
   <!-- GLOBAL EDITOR -->
@@ -51,8 +55,8 @@
          foreground="bianco"/>
 
 <style name="selection"
-       background="#34516A"
-       foreground="#FBF7F2"/>
+       background="selection-bg"
+       foreground="selection-fg"/>
 
   <style name="cursor"
          background="cyan"
