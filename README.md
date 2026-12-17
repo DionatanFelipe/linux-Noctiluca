@@ -398,6 +398,13 @@ Salve o arquivo. O tema será aplicado na próxima inicialização da tela de lo
 
 ---
 
+
+OBS. Gosto de usar este tema com o pacote de ícones que achei no opendesktop, segue o link (Não tenho relação, todo crédito ao autor.): Tiberius Icons: https://www.opendesktop.org/p/2382895
+
+
+
+---
+
 ## Estrutura do projeto
 
 ```text
@@ -848,6 +855,11 @@ Save the file. The theme will be applied the next time the login screen starts.
 
 ---
 
+
+P.S. I like using this theme with the icon pack I found on OpenDesktop. Here’s the link (I’m not affiliated with it; all credit goes to the author): Tiberius Icons: https://www.opendesktop.org/p/2382895
+
+
+---
 ## Project Structure
 
 ```text
@@ -1302,6 +1314,12 @@ Guarda el archivo. El tema se aplicará la próxima vez que se inicie la pantall
 
 ---
 
+
+P. D. Me gusta usar este tema con el paquete de iconos que encontré en OpenDesktop. Aquí está el enlace (no tengo ninguna relación con el autor; todo el crédito es suyo): Tiberius Icons: https://www.opendesktop.org/p/2382895
+
+
+
+---
 ## Estructura del proyecto
 
 ```text
