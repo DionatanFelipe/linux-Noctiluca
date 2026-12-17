@@ -60,10 +60,15 @@ A junção de todas essas referências, cada uma contribuindo de uma maneira dif
 
 ## Sway e Waybar
   ![Preview](Captura/Barra.jpg)
+  
+<p align="center">
+    <img src="Captura/Notificação.jpg" width="15%" alt="Noctiluca Desktop">
+
+</p>
+
   --------------------------------------
   
 ![Preview](Captura/2026-12-15T13:53:16,188115773-03:00.png)
-
 ---------------------------------------
 
 <p align="center">
@@ -72,6 +77,8 @@ A junção de todas essas referências, cada uma contribuindo de uma maneira dif
 
 
 </p>
+
+
 
 ## ROFI
 
@@ -518,9 +525,16 @@ The combination of all these references, each contributing something different, 
 
 ## Sway and Waybar
   ![Preview](Captura/Barra.jpg)
+
+  <p align="center">
+    <img src="Captura/Notificação.jpg" width="15%" alt="Noctiluca Desktop">
+
+</p>
+  
   --------------------------------------
   
 ![Preview](Captura/2026-12-15T13:53:16,188115773-03:00.png)
+
 
 ---------------------------------------
 
@@ -977,6 +991,12 @@ La combinación de todas estas referencias, cada una aportando algo diferente, t
 
 ## Sway y Waybar
   ![Vista previa](Captura/Barra.jpg)
+
+
+  <p align="center">
+    <img src="Captura/Notificação.jpg" width="15%" alt="Noctiluca Desktop">
+
+</p>
   --------------------------------------
   
 ![Vista previa](Captura/2026-12-15T13:53:16,188115773-03:00.png)
