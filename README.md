@@ -16,7 +16,7 @@
 <p align="center">
   <strong>Um tema completo para Sway Linux</strong>
   <br>
-  <sub>Sway · Waybar · Rofi · Foot · GTK3 · GTK4 · Dunst · Swaylock · SDDM</sub>
+  <sub>Sway · Waybar · Rofi · Foot · GTK3 · GTK4 · Dunst · Swaylock · Gnome Text Editor · SDDM</sub>
 </p>
 
 ---
@@ -40,6 +40,7 @@ A junção de todas essas referências, cada uma contribuindo de uma maneira dif
 - **Dunst** — Sistema de notificações.
 - **Swaylock** — Tela de bloqueio.
 - **SDDM** — Tema para a tela de login.
+- **Gnome Text Editor** — Tema para editor de texto Gnome.
 
 <p align="center">
   <strong>NOCTILUCA</strong>
@@ -95,7 +96,7 @@ A junção de todas essas referências, cada uma contribuindo de uma maneira dif
   <img src="Captura/2026-12-15T13:33:18,419665987-03:00.png" width="100%" alt="GTK4">
 </p>
 
-## Foot, Dunst e Swaylock
+## Foot, Dunst, Swaylock e Gnome Text Editor
 
 <p align="center">
   <!-- ADICIONE AQUI OS PREVIEWS -->
@@ -104,6 +105,8 @@ A junção de todas essas referências, cada uma contribuindo de uma maneira dif
   <img src="Captura/2026-12-15T13:43:45,759562378-03:00.png" width="100%" alt="Dunst">
   <img src="Captura/IMG_20261215_011520_HDR.jpg" width="100%" alt="Swaylock">
     <img src="Captura/Imagem Não Salva 2.jpg" width="100%" alt="Swaylock">
+      <img src="Captura/EditorDeTexto.png" width="100%" alt="GnomeTextEditor">
+
 
 </p>
 
@@ -403,7 +406,45 @@ Substitua `testarossa-PT-BR` pelo nome do idioma escolhido.
 
 Salve o arquivo. O tema será aplicado na próxima inicialização da tela de login.
 
+## 11. GNOME Text Editor
+
+O projeto inclui o tema Testarossa Night Drive para o GNOME Text Editor, compatível com GtkSourceView 5, disponível em local/share/gtksourceview-5/styles/.
+
+Instalando o tema
+
+Crie o diretório de estilos:
+
+```bash mkdir -p ~/.local/share/gtksourceview-5/styles/ ```
+
+Copie o tema para o diretório:
+
+```bash cp local/share/gtksourceview-5/styles/testarossa-night-drive.xml ~/.local/share/gtksourceview-5/styles/ ```
+
+Ativando o tema
+
+Abra o GNOME Text Editor e acesse Preferences (Preferências).
+
+Na seção Appearance (Aparência), selecione Testarossa Night Drive.
+
+Compatibilidade com Flatpak
+
+Se o GNOME Text Editor estiver instalado via Flatpak e não reconhecer o tema, conceda acesso ao diretório de estilos:
+
+```bash flatpak override --user --filesystem=~/.local/share/gtksourceview-5:ro org.gnome.TextEditor ```
+
+Feche e abra novamente o editor.
+
+Removendo a permissão
+
+Para remover a permissão adicional concedida ao Flatpak:
+
+```bash flatpak override --user --reset org.gnome.TextEditor ```
+
+O tema continuará instalado no diretório do usuário, mas o Flatpak perderá a permissão adicional de acesso.
+
 ---
+
+
 
 
 OBS. Gosto de usar este tema com o pacote de ícones que achei no opendesktop, segue o link (Não tenho relação, todo crédito ao autor.): Tiberius Icons: https://www.opendesktop.org/p/2382895
@@ -433,13 +474,13 @@ linux-Noctiluca/
 │   ├── swaylock/
 │   │   └── config
 │   ├── waybar/
-│   │   └── config
+│   │   ├── config
 │   │   └── style.css
 │   ├── waybar-EN/
-│   │   └── config
+│   │   ├── config
 │   │   └── style.css
 │   └── waybar-ES/
-│       └── config
+│       ├── config
 │       └── style.css
 │
 ├── themes/
@@ -466,6 +507,12 @@ linux-Noctiluca/
 │           ├── testarossa-ESP/
 │           └── testarossa-PT-BR/
 │
+├── local/
+│   └── share/
+│       └── gtksourceview-5/
+│           └── styles/
+│               └── testarossa-night-drive.xml
+│
 ├── LICENSE
 └── README.md
 ```
@@ -487,7 +534,7 @@ linux-Noctiluca/
 <p align="center">
   <strong>A complete theme for Sway Linux</strong>
   <br>
-  <sub>Sway · Waybar · Rofi · Foot · GTK3 · GTK4 · Dunst · Swaylock · SDDM</sub>
+  <sub>Sway · Waybar · Rofi · Foot · GTK3 · GTK4 · Dunst · Swaylock · Gnome Text Editor · SDDM</sub>
 </p>
 
 ---
@@ -511,6 +558,7 @@ The combination of all these references, each contributing something different, 
 - **Dunst** — Notification daemon.
 - **Swaylock** — Screen locker.
 - **SDDM** — Login manager theme.
+- **GNOME Text Editor** — heme for the GNOME text editor.
 
 <p align="center">
   <strong>NOCTILUCA</strong>
@@ -566,15 +614,17 @@ The combination of all these references, each contributing something different, 
   <img src="Captura/2026-12-15T13:33:18,419665987-03:00.png" width="100%" alt="GTK4">
 </p>
 
-## Foot, Dunst and Swaylock
+## Foot, Dunst, Swaylock and Gnome Text Editor
 
 <p align="center">
-  <!-- ADD THE PREVIEWS HERE -->
+  <!-- ADICIONE AQUI OS PREVIEWS -->
   <img src="Captura/2026-12-15T13:35:12,595232525-03:00.png" width="100%" alt="Foot">
     <img src="Captura/2026-12-15T13:36:31,528663888-03:00.png" width="100%" alt="Foot">
   <img src="Captura/2026-12-15T13:43:45,759562378-03:00.png" width="100%" alt="Dunst">
   <img src="Captura/IMG_20261215_011520_HDR.jpg" width="100%" alt="Swaylock">
     <img src="Captura/Imagem Não Salva 2.jpg" width="100%" alt="Swaylock">
+      <img src="Captura/EditorDeTexto.png" width="100%" alt="GnomeTextEditor">
+
 
 </p>
 
@@ -873,6 +923,41 @@ Replace `testarossa-PT-BR` with the directory name of your selected language.
 
 Save the file. The theme will be applied the next time the login screen starts.
 
+## 11. GNOME Text Editor
+
+The project includes the Testarossa Night Drive theme for GNOME Text Editor, compatible with GtkSourceView 5. The theme is available in local/share/gtksourceview-5/styles/.
+
+Installing the theme
+
+Create the styles directory:
+
+```bash mkdir -p ~/.local/share/gtksourceview-5/styles/ ```
+
+Copy the theme into the directory:
+
+```bash cp local/share/gtksourceview-5/styles/testarossa-night-drive.xml ~/.local/share/gtksourceview-5/styles/ ```
+
+Activating the theme
+
+Open GNOME Text Editor and go to Preferences.
+
+Under Appearance, select Testarossa Night Drive.
+
+Flatpak compatibility
+
+If GNOME Text Editor is installed via Flatpak and does not recognize the theme, grant access to the styles directory:
+
+```bash flatpak override --user --filesystem=~/.local/share/gtksourceview-5:ro org.gnome.TextEditor ```
+
+Close and reopen the editor.
+
+Removing the permission
+
+To remove the additional permission granted to Flatpak:
+
+```bash flatpak override --user --reset org.gnome.TextEditor ```
+
+The theme will remain installed in the user's directory, but Flatpak will no longer have the additional access permission.
 ---
 
 
@@ -901,13 +986,13 @@ linux-Noctiluca/
 │   ├── swaylock/
 │   │   └── config
 │   ├── waybar/
-│   │   └── config
+│   │   ├── config
 │   │   └── style.css
 │   ├── waybar-EN/
-│   │   └── config
+│   │   ├── config
 │   │   └── style.css
 │   └── waybar-ES/
-│       └── config
+│       ├── config
 │       └── style.css
 │
 ├── themes/
@@ -934,6 +1019,12 @@ linux-Noctiluca/
 │           ├── testarossa-ESP/
 │           └── testarossa-PT-BR/
 │
+├── local/
+│   └── share/
+│       └── gtksourceview-5/
+│           └── styles/
+│               └── testarossa-night-drive.xml
+│
 ├── LICENSE
 └── README.md
 ```
@@ -959,7 +1050,7 @@ linux-Noctiluca/
 <p align="center">
   <strong>Un tema completo para Sway Linux</strong>
   <br>
-  <sub>Sway · Waybar · Rofi · Foot · GTK3 · GTK4 · Dunst · Swaylock · SDDM</sub>
+  <sub>Sway · Waybar · Rofi · Foot · GTK3 · GTK4 · Dunst · Swaylock · Gnome Text Editor · SDDM</sub>
 </p>
 
 ---
@@ -983,6 +1074,8 @@ La combinación de todas estas referencias, cada una aportando algo diferente, t
 - **Dunst** — Sistema de notificaciones.
 - **Swaylock** — Bloqueador de pantalla.
 - **SDDM** — Tema para la pantalla de inicio de sesión.
+- **GNOME Text Editor** — Tema para el editor de texto de GNOME.
+
 
 <p align="center">
   <strong>NOCTILUCA</strong>
@@ -1036,16 +1129,17 @@ La combinación de todas estas referencias, cada una aportando algo diferente, t
   <img src="Captura/2026-12-15T12:36:44,262168660-03:00.png" width="100%" alt="GTK3">
   <img src="Captura/2026-12-15T13:33:18,419665987-03:00.png" width="100%" alt="GTK4">
 </p>
-
-## Foot, Dunst y Swaylock
+## Foot, Dunst, Swaylock y Gnome Text Editor
 
 <p align="center">
-  <!-- AÑADE AQUÍ LAS VISTAS PREVIAS -->
+  <!-- ADICIONE AQUI OS PREVIEWS -->
   <img src="Captura/2026-12-15T13:35:12,595232525-03:00.png" width="100%" alt="Foot">
     <img src="Captura/2026-12-15T13:36:31,528663888-03:00.png" width="100%" alt="Foot">
   <img src="Captura/2026-12-15T13:43:45,759562378-03:00.png" width="100%" alt="Dunst">
   <img src="Captura/IMG_20261215_011520_HDR.jpg" width="100%" alt="Swaylock">
     <img src="Captura/Imagem Não Salva 2.jpg" width="100%" alt="Swaylock">
+      <img src="Captura/EditorDeTexto.png" width="100%" alt="GnomeTextEditor">
+
 
 </p>
 
@@ -1344,6 +1438,42 @@ Sustituye `testarossa-PT-BR` por el nombre del directorio del idioma seleccionad
 
 Guarda el archivo. El tema se aplicará la próxima vez que se inicie la pantalla de inicio de sesión.
 
+
+## 11. GNOME Text Editor
+
+El proyecto incluye el tema Testarossa Night Drive para GNOME Text Editor, compatible con GtkSourceView 5. El tema está disponible en local/share/gtksourceview-5/styles/.
+
+Instalación del tema
+
+Crea el directorio de estilos:
+
+```bash mkdir -p ~/.local/share/gtksourceview-5/styles/ ```
+
+Copia el tema en el directorio:
+
+```bash cp local/share/gtksourceview-5/styles/testarossa-night-drive.xml ~/.local/share/gtksourceview-5/styles/ ```
+
+Activación del tema
+
+Abre GNOME Text Editor y accede a Preferencias.
+
+En la sección Apariencia, selecciona Testarossa Night Drive.
+
+Compatibilidad con Flatpak
+
+Si GNOME Text Editor está instalado mediante Flatpak y no reconoce el tema, concede acceso al directorio de estilos:
+
+```bash flatpak override --user --filesystem=~/.local/share/gtksourceview-5:ro org.gnome.TextEditor ```
+
+Cierra y vuelve a abrir el editor.
+
+Eliminar el permiso
+
+Para eliminar el permiso adicional concedido a Flatpak:
+
+```bash flatpak override --user --reset org.gnome.TextEditor ```
+
+El tema seguirá instalado en el directorio del usuario, pero Flatpak dejará de tener el permiso adicional de acceso.
 ---
 
 
@@ -1373,13 +1503,13 @@ linux-Noctiluca/
 │   ├── swaylock/
 │   │   └── config
 │   ├── waybar/
-│   │   └── config
+│   │   ├── config
 │   │   └── style.css
 │   ├── waybar-EN/
-│   │   └── config
+│   │   ├── config
 │   │   └── style.css
 │   └── waybar-ES/
-│       └── config
+│       ├── config
 │       └── style.css
 │
 ├── themes/
@@ -1405,6 +1535,12 @@ linux-Noctiluca/
 │           ├── testarossa-EN/
 │           ├── testarossa-ESP/
 │           └── testarossa-PT-BR/
+│
+├── local/
+│   └── share/
+│       └── gtksourceview-5/
+│           └── styles/
+│               └── testarossa-night-drive.xml
 │
 ├── LICENSE
 └── README.md
