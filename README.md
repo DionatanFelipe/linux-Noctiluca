@@ -958,6 +958,8 @@ To remove the additional permission granted to Flatpak:
 ```bash flatpak override --user --reset org.gnome.TextEditor ```
 
 The theme will remain installed in the user's directory, but Flatpak will no longer have the additional access permission.
+
+
 ---
 
 
@@ -1474,6 +1476,8 @@ Para eliminar el permiso adicional concedido a Flatpak:
 ```bash flatpak override --user --reset org.gnome.TextEditor ```
 
 El tema seguirá instalado en el directorio del usuario, pero Flatpak dejará de tener el permiso adicional de acceso.
+
+
 ---
 
 
