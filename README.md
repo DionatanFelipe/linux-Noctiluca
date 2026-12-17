@@ -432,8 +432,14 @@ linux-Noctiluca/
 │   │   └── config
 │   ├── swaylock/
 │   │   └── config
-│   └── waybar/
-│       ├── config
+│   ├── waybar/
+│   │   └── config
+│   │   └── style.css
+│   ├── waybar-EN/
+│   │   └── config
+│   │   └── style.css
+│   └── waybar-ES/
+│       └── config
 │       └── style.css
 │
 ├── themes/
@@ -894,8 +900,14 @@ linux-Noctiluca/
 │   │   └── config
 │   ├── swaylock/
 │   │   └── config
-│   └── waybar/
-│       ├── config
+│   ├── waybar/
+│   │   └── config
+│   │   └── style.css
+│   ├── waybar-EN/
+│   │   └── config
+│   │   └── style.css
+│   └── waybar-ES/
+│       └── config
 │       └── style.css
 │
 ├── themes/
@@ -1360,8 +1372,14 @@ linux-Noctiluca/
 │   │   └── config
 │   ├── swaylock/
 │   │   └── config
-│   └── waybar/
-│       ├── config
+│   ├── waybar/
+│   │   └── config
+│   │   └── style.css
+│   ├── waybar-EN/
+│   │   └── config
+│   │   └── style.css
+│   └── waybar-ES/
+│       └── config
 │       └── style.css
 │
 ├── themes/
