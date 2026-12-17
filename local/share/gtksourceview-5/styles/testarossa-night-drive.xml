@@ -50,9 +50,9 @@
          background="bg-dark"
          foreground="bianco"/>
 
-  <style name="selection"
-         background="violet"
-         foreground="white"/>
+<style name="selection"
+       background="#34516A"
+       foreground="#FBF7F2"/>
 
   <style name="cursor"
          background="cyan"
@@ -468,4 +468,3 @@
          foreground="pink"/>
 
 </style-scheme>
-
