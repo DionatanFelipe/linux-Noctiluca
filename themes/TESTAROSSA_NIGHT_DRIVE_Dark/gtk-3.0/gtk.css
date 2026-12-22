@@ -1,0 +1,1992 @@
+/* ==========================================================
+   TESTAROSSA NIGHT DRIVE  ·  Island Edition
+   Vice City neon  ×  Ferrari Testarossa  ×  Bianco
+   ----------------------------------------------------------
+   Toda cor do tema nasce aqui. Mude uma vez, muda em tudo.
+   ========================================================== */
+
+/* --- Canvas e ilhas ---------------------------------------- */
+@define-color bg_deep        #0B111D;   /* fundo dos campos / vãos       */
+@define-color bg_dark        #101827;   /* canvas da janela              */
+@define-color bg_color       #172337;   /* ilha base                     */
+@define-color bg_surface     #1B2940;   /* ilha elevada (headerbar)      */
+@define-color bg_elevated    #253752;   /* hover / popover / menu        */
+@define-color bg_hover       #304B68;
+@define-color input_bg       #0F1A2C;
+
+/* --- Texto: Bianco ----------------------------------------- */
+@define-color bianco         #FBF7F2;
+@define-color fg_color       #F1EAF5;
+@define-color fg_dim         #AFC2D6;
+@define-color fg_muted       #8295AD;
+@define-color fg_disabled    #64758C;
+
+/* --- Acentos: Vice City + Rosso Corsa ---------------------- */
+@define-color accent_color   #38C9E8;   /* ciano — ignição               */
+@define-color accent_light   #8EDDF2;
+@define-color accent_dark    #24566B;
+@define-color accent_violet  #8C82FF;
+@define-color accent_pink    #F17DBD;
+@define-color accent_coral   #FF665F;
+@define-color rosso          #E5323D;   /* Rosso Corsa — perigo/fechar   */
+@define-color rosso_deep     #B81F36;
+@define-color accent_amber   #FFB454;
+@define-color accent_green   #63D6A0;
+
+/* --- Linhas ------------------------------------------------ */
+@define-color line              rgba(119, 157, 202, 0.25);
+@define-color line_strong       rgba(143, 178, 215, 0.42);
+
+/* --- Estados ----------------------------------------------- */
+@define-color error_color    #FF665F;
+@define-color success_color  #63D6A0;
+@define-color warning_color  #FFB454;
+@define-color info_color     #38C9E8;
+
+/* --- Compatibilidade GTK clássica -------------------------- */
+@define-color theme_bg_color            #101827;
+@define-color theme_fg_color            #F1EAF5;
+@define-color theme_base_color          #172337;
+@define-color theme_text_color          #F1EAF5;
+@define-color theme_selected_bg_color   #8C82FF;
+@define-color theme_selected_fg_color   #FBF7F2;
+@define-color theme_unfocused_bg_color  #101827;
+@define-color theme_unfocused_fg_color  #AFC2D6;
+@define-color theme_unfocused_base_color #172337;
+@define-color theme_unfocused_text_color #AFC2D6;
+@define-color theme_unfocused_selected_bg_color #5F579E;
+@define-color theme_unfocused_selected_fg_color #FBF7F2;
+@define-color borders           rgba(119, 157, 202, 0.25);
+@define-color unfocused_borders rgba(119, 157, 202, 0.15);
+@define-color insensitive_bg_color      #141E31;
+@define-color insensitive_fg_color      #64758C;
+@define-color insensitive_base_color    #101827;
+@define-color content_view_bg           #172337;
+@define-color link_color                #38C9E8;
+@define-color visited_link_color        #A69AFF;
+@define-color warning_color_adw         #FFB454;
+
+/* ==========================================================
+   BASE — canvas e tipografia
+   ========================================================== */
+
+
+window,
+.background {
+    background-color: @bg_dark;
+    color: @fg_color;
+}
+
+label.dim-label,
+.dim-label {
+    color: @fg_muted;
+}
+
+label.title-1 { font-size: 2em;    font-weight: 800; }
+label.title-2 { font-size: 1.5em;  font-weight: 800; }
+label.title-3 { font-size: 1.2em;  font-weight: 700; }
+label.title-4 { font-size: 1.05em; font-weight: 700; }
+label.heading { font-weight: 700; color: @fg_dim; }
+label.caption { font-size: 0.82em; color: @fg_muted; }
+label.caption-heading { font-size: 0.82em; font-weight: 700; color: @fg_muted; }
+.monospace { font-family: monospace; }
+
+label.error,   .error   { color: @error_color; }
+label.warning, .warning { color: @warning_color; }
+label.success, .success { color: @success_color; }
+label.accent,  .accent  { color: @accent_light; }
+
+selection,
+label selection,
+entry selection,
+textview text selection {
+    background-color: rgba(140, 130, 255, 0.42);
+    color: @bianco;
+}
+
+*:link,
+*:link label,
+button.link,
+button.link label,
+button.link:visited {
+    color: @accent_color;
+}
+
+*:visited,
+*:visited label {
+    color: #A69AFF;
+}
+
+*:link:hover,
+button.link:hover,
+button.link:hover label {
+    color: @accent_pink;
+}
+
+*:disabled,
+label:disabled {
+    color: @fg_disabled;
+}
+
+separator {
+    background-color: @line;
+    min-width: 1px;
+    min-height: 1px;
+}
+
+/* ==========================================================
+   BOTÕES — cápsulas de 12px, brilho ciano no hover
+   ========================================================== */
+
+button {
+    color: #DCE7F2;
+    font-weight: 600;
+
+    min-height: 24px;
+    min-width: 16px;
+    padding: 5px 16px;
+
+    background-color: @bg_surface;
+    background-image: linear-gradient(to bottom,
+                                      rgba(255, 255, 255, 0.055),
+                                      rgba(255, 255, 255, 0.0));
+    border: 1px solid rgba(143, 178, 215, 0.22);
+    border-radius: 12px;
+
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+
+    transition: background-color 160ms ease,
+                border-color 160ms ease,
+                box-shadow 160ms ease,
+                color 160ms ease;
+}
+
+button:hover {
+    color: @bianco;
+    background-color: @bg_elevated;
+    border-color: rgba(56, 201, 232, 0.55);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.28),
+                0 0 14px rgba(56, 201, 232, 0.14);
+}
+
+button:active,
+button:checked {
+    color: @bianco;
+    background-color: #2A2347;
+    background-image: none;
+    border-color: @accent_violet;
+    box-shadow: inset 0 -2px 0 @accent_pink,
+                0 0 14px rgba(241, 125, 189, 0.16);
+}
+
+button:checked:hover {
+    background-color: #33295A;
+}
+
+button:disabled {
+    color: @fg_disabled;
+    background-color: rgba(27, 41, 64, 0.55);
+    background-image: none;
+    border-color: rgba(143, 178, 215, 0.10);
+    box-shadow: none;
+}
+
+button:focus {
+    outline: 2px solid rgba(241, 125, 189, 0.70);
+    outline-offset: 2px;
+}
+
+/* Ação principal — ignição ciano */
+button.suggested-action {
+    color: #06141C;
+    font-weight: 800;
+    background-color: @accent_color;
+    background-image: linear-gradient(to bottom, #62DCF4, #2DB6D8);
+    border: 1px solid #8EE8F8;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35),
+                0 0 16px rgba(56, 201, 232, 0.28);
+}
+
+button.suggested-action:hover {
+    color: #020B10;
+    background-image: linear-gradient(to bottom, #7BE6FA, #3FC6E8);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35),
+                0 0 22px rgba(56, 201, 232, 0.45);
+}
+
+button.suggested-action:active,
+button.suggested-action:checked {
+    color: #06141C;
+    background-image: linear-gradient(to bottom, #2DB6D8, #2299B8);
+    border-color: @accent_pink;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.30);
+}
+
+button.suggested-action:disabled {
+    color: rgba(6, 20, 28, 0.55);
+    background-image: none;
+    background-color: rgba(56, 201, 232, 0.35);
+    border-color: transparent;
+    box-shadow: none;
+}
+
+/* Ação destrutiva — Rosso Corsa */
+button.destructive-action {
+    color: @bianco;
+    font-weight: 800;
+    background-color: @rosso;
+    background-image: linear-gradient(to bottom, #F0434E, #C92A3C);
+    border: 1px solid #FF8A92;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35),
+                0 0 16px rgba(229, 50, 61, 0.30);
+}
+
+button.destructive-action:hover {
+    background-image: linear-gradient(to bottom, #FF5560, #D8303F);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35),
+                0 0 22px rgba(229, 50, 61, 0.50);
+}
+
+button.destructive-action:active,
+button.destructive-action:checked {
+    background-image: linear-gradient(to bottom, #C92A3C, #A81B30);
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.35);
+}
+
+button.destructive-action:disabled {
+    color: rgba(251, 247, 242, 0.5);
+    background-image: none;
+    background-color: rgba(229, 50, 61, 0.30);
+    border-color: transparent;
+    box-shadow: none;
+}
+
+/* Botões sem moldura */
+button.flat,
+button.image-button.flat,
+.flat button {
+    background-color: transparent;
+    background-image: none;
+    border-color: transparent;
+    box-shadow: none;
+    color: @fg_dim;
+}
+
+button.flat:hover {
+    color: @bianco;
+    background-color: rgba(143, 178, 215, 0.12);
+    border-color: transparent;
+    box-shadow: none;
+}
+
+button.flat:active,
+button.flat:checked {
+    color: @bianco;
+    background-color: rgba(140, 130, 255, 0.24);
+    border-color: transparent;
+    box-shadow: inset 0 -2px 0 @accent_pink;
+}
+
+button.flat:disabled {
+    color: @fg_disabled;
+    background-color: transparent;
+}
+
+/* Redondos */
+button.circular {
+    min-width: 24px;
+    min-height: 24px;
+    padding: 5px;
+    border-radius: 999px;
+}
+
+button.image-button {
+    padding: 5px 9px;
+}
+
+button.pill {
+    border-radius: 999px;
+    padding: 9px 26px;
+}
+
+/* Botões conectados: um só módulo */
+.linked > button,
+.linked > entry,
+.linked > spinbutton,
+.linked > combobox > box > button,
+.linked > dropdown > button {
+    border-radius: 0;
+    margin: 0;
+}
+
+.linked > button:first-child,
+.linked > entry:first-child,
+.linked > spinbutton:first-child,
+.linked > combobox:first-child > box > button,
+.linked > dropdown:first-child > button {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.linked > button:last-child,
+.linked > entry:last-child,
+.linked > spinbutton:last-child,
+.linked > combobox:last-child > box > button,
+.linked > dropdown:last-child > button {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.linked > button:not(:last-child) {
+    border-right-width: 0;
+}
+
+.linked > button:checked + button:not(:last-child),
+.linked > button:hover + button:not(:last-child) {
+    border-left-color: rgba(56, 201, 232, 0.55);
+}
+
+/* ==========================================================
+   ENTRADAS — campos recuados, foco com halo ciano
+   ========================================================== */
+
+entry,
+spinbutton {
+    color: @fg_color;
+    caret-color: @accent_pink;
+
+    min-height: 24px;
+    padding: 5px 12px;
+
+    background-color: @input_bg;
+    border: 1px solid rgba(143, 178, 215, 0.22);
+    border-radius: 12px;
+
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.30);
+
+    transition: background-color 160ms ease,
+                border-color 160ms ease,
+                box-shadow 160ms ease;
+}
+
+entry:hover,
+spinbutton:hover {
+    border-color: rgba(143, 178, 215, 0.42);
+}
+
+entry:focus,
+entry:focus-within,
+spinbutton:focus,
+spinbutton:focus-within {
+    background-color: #0C1626;
+    border-color: @accent_color;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.30),
+                0 0 0 3px rgba(56, 201, 232, 0.18);
+    outline: none;
+}
+
+entry:disabled,
+spinbutton:disabled {
+    color: @fg_disabled;
+    background-color: rgba(15, 26, 44, 0.55);
+    border-color: rgba(143, 178, 215, 0.10);
+    box-shadow: none;
+}
+
+entry.error,
+entry.error:focus,
+spinbutton.error {
+    border-color: @error_color;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.30),
+                0 0 0 3px rgba(255, 102, 95, 0.18);
+}
+
+entry.warning,
+entry.warning:focus,
+spinbutton.warning {
+    border-color: @warning_color;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.30),
+                0 0 0 3px rgba(255, 180, 84, 0.18);
+}
+
+entry.success,
+entry.success:focus {
+    border-color: @success_color;
+}
+
+entry > image,
+entry image {
+    color: @fg_muted;
+}
+
+entry > image:hover,
+entry image:hover {
+    color: @accent_color;
+}
+
+entry placeholder,
+entry text placeholder,
+textview text placeholder {
+    color: @fg_muted;
+}
+
+entry progress,
+entry > progress {
+    margin: 0 -8px;
+    min-height: 3px;
+    border-radius: 99px;
+    background-color: transparent;
+    background-image: linear-gradient(to right,
+                                      @accent_color, @accent_violet, @accent_pink);
+}
+
+/* Campo numérico */
+spinbutton {
+    padding: 0;
+}
+
+spinbutton > entry,
+spinbutton > text,
+spinbutton text {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+    padding: 5px 4px 5px 12px;
+}
+
+spinbutton button {
+    min-height: 16px;
+    min-width: 28px;
+    margin: 0;
+    padding: 0 4px;
+    color: @fg_dim;
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    border-left: 1px solid rgba(143, 178, 215, 0.14);
+}
+
+spinbutton button:hover {
+    color: @accent_color;
+    background-color: rgba(56, 201, 232, 0.10);
+}
+
+spinbutton button:active {
+    color: @bianco;
+    background-color: rgba(56, 201, 232, 0.20);
+    box-shadow: none;
+}
+
+spinbutton button:last-child,
+spinbutton button.up {
+    border-top-right-radius: 11px;
+    border-bottom-right-radius: 11px;
+}
+
+spinbutton.vertical button.up   { border-radius: 11px 11px 0 0; border-left: none; }
+spinbutton.vertical button.down { border-radius: 0 0 11px 11px; border-left: none; }
+
+/* ==========================================================
+   TEXTVIEW
+   ========================================================== */
+
+textview,
+textview text,
+.view,
+iconview {
+    color: @fg_color;
+    background-color: @bg_color;
+}
+
+textview border,
+textview .left,
+textview .right,
+textview .top,
+textview .bottom {
+    background-color: @bg_surface;
+    color: @fg_muted;
+}
+
+/* ==========================================================
+   CHECK & RADIO — marcados em ciano, tique em bianco
+   ========================================================== */
+
+checkbutton,
+radiobutton {
+    background-color: transparent;
+    color: @fg_color;
+    padding: 2px 3px;
+    border-color: transparent;
+}
+
+check,
+radio {
+    min-width: 18px;
+    min-height: 18px;
+    margin: 0 4px;
+    padding: 0;
+
+    color: @bianco;
+    background-color: @input_bg;
+    background-image: none;
+    border: 1px solid rgba(143, 178, 215, 0.40);
+    border-radius: 6px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
+
+    transition: background-color 140ms ease,
+                border-color 140ms ease,
+                box-shadow 140ms ease;
+}
+
+radio {
+    border-radius: 999px;
+}
+
+check:hover,
+radio:hover {
+    border-color: @accent_color;
+    background-color: #12213A;
+}
+
+check:checked,
+radio:checked,
+check:indeterminate,
+radio:indeterminate {
+    color: #06141C;
+    background-color: @accent_color;
+    background-image: linear-gradient(to bottom, #62DCF4, #2DB6D8);
+    border-color: #8EE8F8;
+    box-shadow: 0 0 10px rgba(56, 201, 232, 0.30);
+}
+
+check:disabled,
+radio:disabled {
+    color: @fg_disabled;
+    background-color: rgba(15, 26, 44, 0.55);
+    background-image: none;
+    border-color: rgba(143, 178, 215, 0.14);
+    box-shadow: none;
+}
+
+check:checked:disabled,
+radio:checked:disabled {
+    background-color: rgba(56, 201, 232, 0.30);
+}
+
+/* ==========================================================
+   SWITCH — pílula com botão Bianco
+   ========================================================== */
+
+switch {
+    min-width: 50px;
+    min-height: 26px;
+    margin: 2px 0;
+    padding: 0;
+
+    color: transparent;
+    background-color: @input_bg;
+    background-image: none;
+    border: 1px solid rgba(143, 178, 215, 0.30);
+    border-radius: 999px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.35);
+
+    transition: background-color 180ms ease,
+                border-color 180ms ease,
+                box-shadow 180ms ease;
+}
+
+switch:hover {
+    border-color: rgba(56, 201, 232, 0.60);
+}
+
+switch:checked {
+    color: transparent;
+    background-color: @accent_color;
+    background-image: linear-gradient(to right, #2DB6D8, #62DCF4);
+    border-color: #8EE8F8;
+    box-shadow: 0 0 14px rgba(56, 201, 232, 0.35);
+}
+
+switch:disabled {
+    opacity: 0.45;
+}
+
+switch slider {
+    min-width: 20px;
+    min-height: 20px;
+    margin: 2px;
+    padding: 0;
+
+    color: @bianco;
+    background-color: #D8E2EE;
+    background-image: linear-gradient(to bottom, #FFFFFF, #CBD6E3);
+    border: none;
+    border-radius: 999px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+
+    transition: background-color 180ms ease;
+}
+
+switch:checked slider {
+    background-image: linear-gradient(to bottom, #FFFFFF, #EDE6F2);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45),
+                0 0 8px rgba(255, 255, 255, 0.25);
+}
+
+/* ==========================================================
+   SCALE — trilho fino, preenchimento pôr-do-sol de Miami
+   ========================================================== */
+
+scale {
+    min-height: 16px;
+    min-width: 16px;
+    padding: 4px;
+}
+
+scale.horizontal { min-width: 120px; }
+scale.vertical   { min-height: 120px; }
+
+scale trough {
+    background-color: @input_bg;
+    background-image: none;
+    border: 1px solid rgba(143, 178, 215, 0.20);
+    border-radius: 999px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
+    min-height: 6px;
+    min-width: 6px;
+}
+
+scale highlight {
+    background-color: @accent_color;
+    background-image: linear-gradient(to right,
+                                      @accent_color, @accent_violet 60%, @accent_pink);
+    border: none;
+    border-radius: 999px;
+    min-height: 6px;
+    min-width: 6px;
+}
+
+scale.vertical highlight {
+    background-image: linear-gradient(to top,
+                                      @accent_color, @accent_violet 60%, @accent_pink);
+}
+
+scale fill {
+    background-color: @accent_color;
+    border-radius: 999px;
+}
+
+scale slider {
+    min-width: 20px;
+    min-height: 20px;
+    margin: -9px;
+    padding: 0;
+
+    background-color: #E6EDF5;
+    background-image: linear-gradient(to bottom, #FFFFFF, #D3DDE9);
+    border: 2px solid @accent_color;
+    border-radius: 999px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5),
+                0 0 10px rgba(56, 201, 232, 0.30);
+
+    transition: border-color 140ms ease,
+                box-shadow 140ms ease;
+}
+
+scale slider:hover,
+scale slider:active {
+    border-color: @accent_pink;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5),
+                0 0 14px rgba(241, 125, 189, 0.45);
+}
+
+scale:disabled { opacity: 0.45; }
+
+scale marks,
+scale mark {
+    color: @fg_muted;
+}
+
+scale mark indicator,
+scale marks indicator {
+    background-color: @line_strong;
+    min-width: 1px;
+    min-height: 4px;
+}
+
+scale value,
+scale mark label {
+    color: @fg_dim;
+    font-size: 0.85em;
+}
+
+/* ==========================================================
+   PROGRESSBAR / LEVELBAR
+   ========================================================== */
+
+progressbar {
+    color: @fg_dim;
+    font-size: 0.82em;
+}
+
+progressbar trough {
+    min-height: 8px;
+    background-color: @input_bg;
+    border: 1px solid rgba(143, 178, 215, 0.18);
+    border-radius: 999px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+progressbar progress {
+    min-height: 8px;
+    min-width: 8px;
+    background-color: @accent_color;
+    background-image: linear-gradient(to right,
+                                      @accent_color, @accent_violet 62%, @accent_pink);
+    border: none;
+    border-radius: 999px;
+    box-shadow: 0 0 10px rgba(241, 125, 189, 0.30);
+}
+
+progressbar.vertical progress {
+    background-image: linear-gradient(to top,
+                                      @accent_color, @accent_violet 62%, @accent_pink);
+}
+
+progressbar.osd trough {
+    min-height: 4px;
+}
+
+levelbar trough {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+levelbar block {
+    min-width: 28px;
+    min-height: 8px;
+    margin: 0 1px;
+    border-radius: 4px;
+    border: none;
+}
+
+levelbar block.empty {
+    background-color: @input_bg;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+levelbar block.filled,
+levelbar block.high,
+levelbar block.filled.level-high {
+    background-color: @accent_color;
+    background-image: linear-gradient(to right, @accent_color, @accent_light);
+}
+
+levelbar block.low,
+levelbar block.filled.level-low {
+    background-color: @accent_amber;
+    background-image: none;
+}
+
+levelbar block.full,
+levelbar block.filled.level-full {
+    background-color: @accent_green;
+    background-image: none;
+}
+
+/* ==========================================================
+   SCROLLBARS — cursores finos, só aparecem quando importam
+   ========================================================== */
+
+scrollbar {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+
+scrollbar trough {
+    background-color: transparent;
+    border: none;
+    min-width: 10px;
+    min-height: 10px;
+}
+
+scrollbar slider {
+    min-width: 6px;
+    min-height: 6px;
+    margin: 2px;
+    border: none;
+    border-radius: 999px;
+    background-color: rgba(143, 178, 215, 0.38);
+    background-image: none;
+    box-shadow: none;
+
+    transition: background-color 160ms ease;
+}
+
+scrollbar slider:hover {
+    background-color: rgba(56, 201, 232, 0.75);
+}
+
+scrollbar slider:active {
+    background-color: @accent_pink;
+}
+
+scrollbar.vertical slider   { min-height: 40px; }
+scrollbar.horizontal slider { min-width: 40px; }
+
+scrollbar button {
+    min-width: 0;
+    min-height: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    box-shadow: none;
+}
+
+scrollbar.overlay-indicator:not(.dragging):not(.hovering) slider {
+    min-width: 4px;
+    min-height: 4px;
+    margin: 3px;
+    background-color: rgba(143, 178, 215, 0.45);
+}
+
+scrollbar.overlay-indicator:not(.dragging):not(.hovering) trough {
+    background-color: transparent;
+}
+
+scrollbar.overlay-indicator.dragging trough,
+scrollbar.overlay-indicator.hovering trough {
+    background-color: rgba(11, 17, 29, 0.55);
+    border-radius: 999px;
+}
+
+scrolledwindow {
+    background-color: transparent;
+}
+
+scrolledwindow undershoot.top    { background-image: linear-gradient(to bottom, rgba(56, 201, 232, 0.14), transparent 14px); }
+scrolledwindow undershoot.bottom { background-image: linear-gradient(to top,    rgba(56, 201, 232, 0.14), transparent 14px); }
+scrolledwindow undershoot.left   { background-image: linear-gradient(to right,  rgba(56, 201, 232, 0.14), transparent 14px); }
+scrolledwindow undershoot.right  { background-image: linear-gradient(to left,   rgba(56, 201, 232, 0.14), transparent 14px); }
+
+/* ==========================================================
+   TOOLTIP
+   ========================================================== */
+
+tooltip,
+tooltip.background {
+    color: @bianco;
+    background-color: #1F2744;
+    border: 1px solid rgba(140, 130, 255, 0.60);
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    text-shadow: none;
+}
+
+tooltip label,
+tooltip * {
+    color: @bianco;
+    background: none;
+    border: none;
+    padding: 2px 4px;
+}
+
+/* ==========================================================
+   FRAME / EXPANDER / INFOBAR / CALENDAR / PANED
+   ========================================================== */
+
+frame > border,
+.frame {
+    border: 1px solid @line;
+    border-radius: 14px;
+    background-color: rgba(23, 35, 55, 0.55);
+}
+
+frame > label {
+    color: @fg_dim;
+    font-weight: 700;
+    margin: 0 8px;
+}
+
+expander arrow,
+expander title arrow {
+    min-width: 16px;
+    min-height: 16px;
+    color: @fg_dim;
+    -gtk-icon-source: -gtk-icontheme("pan-end-symbolic");
+}
+
+expander arrow:checked,
+expander title arrow:checked {
+    color: @accent_color;
+    -gtk-icon-source: -gtk-icontheme("pan-down-symbolic");
+}
+
+expander arrow:hover,
+expander title arrow:hover {
+    color: @accent_color;
+}
+
+infobar > revealer > box,
+infobar {
+    border-radius: 14px;
+}
+
+infobar.info > revealer > box,
+infobar.info {
+    background-color: rgba(56, 201, 232, 0.14);
+    border: 1px solid rgba(56, 201, 232, 0.45);
+    color: @fg_color;
+}
+
+infobar.question > revealer > box,
+infobar.question {
+    background-color: rgba(140, 130, 255, 0.16);
+    border: 1px solid rgba(140, 130, 255, 0.50);
+    color: @fg_color;
+}
+
+infobar.warning > revealer > box,
+infobar.warning {
+    background-color: rgba(255, 180, 84, 0.10);
+    border: 1px solid rgba(255, 180, 84, 0.50);
+    color: @fg_color;
+}
+
+infobar.error > revealer > box,
+infobar.error {
+    background-color: rgba(255, 102, 95, 0.16);
+    border: 1px solid rgba(255, 102, 95, 0.55);
+    color: @fg_color;
+}
+
+infobar label { color: @fg_color; }
+
+calendar {
+    color: @fg_color;
+    background-color: @bg_color;
+    border: 1px solid @line;
+    border-radius: 14px;
+    padding: 4px;
+}
+
+calendar:selected {
+    color: #06141C;
+    background-color: @accent_color;
+    border-radius: 8px;
+}
+
+calendar.header { color: @fg_dim; }
+calendar.button { color: @fg_dim; background: none; border: none; box-shadow: none; }
+calendar.button:hover { color: @accent_color; }
+calendar:indeterminate { color: @fg_disabled; }
+calendar.highlight { color: @accent_pink; font-weight: 700; }
+
+/* --- Divisória lateral: acabamento refinado ------------- */
+
+/* --- Divisória GTK: Flat Midnight ------------------------- */
+
+/* --- Divisória sólida: Midnight --------------------------- */
+
+/* --- GTK 3: Divisória entre painéis ----------------------- */
+
+/* --- Divisória: Testarossa Midnight Line ------------------ */
+/* --- Testarossa: Clean Divider --------------------------- */
+
+/* --- Testarossa: Clean Divider --------------------------- */
+paned > separator,
+paned.horizontal > separator {
+    min-width: 1px;
+    min-height: 1px;
+
+    background-color: transparent;
+    background-image: none;
+
+    border: none;
+    border-radius: 3px;
+    box-shadow: none;
+
+    margin: 5px 0 12px 0;
+
+    -gtk-icon-source: none;
+}
+
+paned > separator:hover {
+    margin-top: 23px;
+    margin-bottom: 55px;
+    background-color: #315674;
+    background-image: none;
+        border: 1px solid #6489A5;
+    border-radius: 1px;
+}
+
+searchbar > revealer > box {
+    background-color: @bg_surface;
+    border-bottom: 1px solid @line;
+    padding: 6px 8px;
+}
+
+statusbar {
+    color: @fg_muted;
+    padding: 4px 8px;
+}
+
+.osd {
+    color: @bianco;
+    background-color: rgba(11, 17, 29, 0.82);
+    border: 1px solid @line_strong;
+    border-radius: 16px;
+}
+
+.card {
+    color: @fg_color;
+    background-color: @bg_surface;
+    border: 1px solid @line;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+/* ==========================================================
+   SPINNER
+   ========================================================== */
+
+spinner {
+    color: @accent_color;
+    min-width: 18px;
+    min-height: 18px;
+}
+
+/* ==========================================================
+   ▌GTK 3 — estrutura própria
+   ========================================================== */
+
+/* --- Janela: ilha flutuante de 20px ------------------------ */
+
+decoration {
+    margin: 16px;
+    border-radius: 20px;
+    border: none;
+    background-color: @bg_dark;
+    box-shadow: 0 14px 36px 2px rgba(0, 0, 0, 0.60),
+                0 0 0 1px rgba(56, 201, 232, 0.50);
+}
+
+decoration:backdrop {
+    box-shadow: 0 8px 22px 1px rgba(0, 0, 0, 0.40),
+                0 0 0 1px rgba(143, 178, 215, 0.12);
+}
+
+.tiled decoration,
+.tiled-top decoration,
+.tiled-bottom decoration,
+.tiled-left decoration,
+.tiled-right decoration {
+    margin: 0;
+    border-radius: 18px;
+    box-shadow: 0 0 0 1px rgba(56, 201, 232, 0.60);
+}
+
+.tiled decoration:backdrop {
+    box-shadow: 0 0 0 1px rgba(143, 178, 215, 0.12);
+}
+
+.maximized decoration,
+.fullscreen decoration {
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.ssd decoration,
+.solid-csd decoration {
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+window.popup decoration,
+window.csd.popup decoration {
+    margin: 0;
+    border-radius: 14px;
+    box-shadow: none;
+}
+
+window.background.csd {
+    background-color: @bg_dark;
+    background-image: none;
+}
+
+window.csd > box,
+window.background.csd > box {
+    background-color: @bg_dark;
+    background-image: none;
+}
+/* Preservar transparência dos menus flutuantes */
+window.popup,
+window.csd.popup,
+window.popup.background,
+window.csd.popup.background {
+    background-color: transparent;
+    background-image: none;
+}
+
+/* Fundo próprio dos popovers */
+popover.background {
+    background-color: @bg_elevated;
+    background-image: none;
+    border-radius: 12px;
+    background-clip: padding-box;
+}
+
+/* --- Headerbar: ilha flutuante ----------------------------- */
+
+headerbar,
+.titlebar:not(headerbar) {
+    min-height: 40px;
+    margin: 8px 8px 0 8px;
+    padding: 4px 8px;
+
+    color: @fg_color;
+    background-color: @bg_surface;
+    background-image: linear-gradient(to bottom,
+                                      rgba(255, 255, 255, 0.06),
+                                      rgba(255, 255, 255, 0.0) 55%);
+    border: 1px solid rgba(143, 178, 215, 0.20);
+    border-radius: 14px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32),
+                inset 0 -2px 0 rgba(241, 125, 189, 0.22);
+}
+
+headerbar:backdrop {
+    color: @fg_muted;
+    background-image: none;
+    background-color: #162033;
+    border-color: rgba(143, 178, 215, 0.10);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+}
+
+headerbar.default-decoration,
+.csd headerbar.default-decoration {
+    min-height: 30px;
+    padding: 2px 6px;
+    margin: 6px 6px 0 6px;
+    border-radius: 14px;
+}
+
+headerbar .title {
+    color: @bianco;
+    font-weight: 800;
+    padding: 0 10px;
+}
+
+headerbar .subtitle {
+    color: @fg_muted;
+    font-size: 0.82em;
+    padding: 0 10px;
+}
+
+headerbar button {
+    min-height: 24px;
+    padding: 4px 12px;
+    background-color: rgba(255, 255, 255, 0.04);
+    background-image: none;
+    border-color: rgba(143, 178, 215, 0.14);
+    box-shadow: none;
+}
+
+headerbar button:hover {
+    background-color: rgba(56, 201, 232, 0.14);
+    border-color: rgba(56, 201, 232, 0.55);
+}
+
+headerbar button:active,
+headerbar button:checked {
+    background-color: #2A2347;
+    border-color: @accent_violet;
+    box-shadow: inset 0 -2px 0 @accent_pink;
+}
+
+headerbar button.suggested-action {
+    background-color: @accent_color;
+    background-image: linear-gradient(to bottom, #62DCF4, #2DB6D8);
+    border-color: #8EE8F8;
+}
+
+headerbar button.destructive-action {
+    background-color: @rosso;
+    background-image: linear-gradient(to bottom, #F0434E, #C92A3C);
+    border-color: #FF8A92;
+}
+
+headerbar button.flat {
+    background-color: transparent;
+    border-color: transparent;
+}
+
+headerbar button.flat:hover {
+    background-color: rgba(143, 178, 215, 0.14);
+}
+
+headerbar entry,
+headerbar spinbutton {
+    min-height: 24px;
+    margin: 0 2px;
+}
+
+/* Controles de janela: círculos, Rosso no fechar */
+button.titlebutton {
+    min-width: 28px;
+    min-height: 28px;
+    margin: 0 2px;
+    padding: 0;
+    color: @fg_dim;
+    background-color: transparent;
+    background-image: none;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    box-shadow: none;
+}
+
+button.titlebutton:hover {
+    color: @bianco;
+    background-color: rgba(56, 201, 232, 0.18);
+    border-color: rgba(56, 201, 232, 0.55);
+    box-shadow: none;
+}
+
+button.titlebutton:active {
+    background-color: rgba(56, 201, 232, 0.30);
+    box-shadow: none;
+}
+
+button.titlebutton.close:hover {
+    color: @bianco;
+    background-color: @rosso;
+    background-image: linear-gradient(to bottom, #F0434E, #C92A3C);
+    border-color: #FF8A92;
+    box-shadow: 0 0 12px rgba(229, 50, 61, 0.50);
+}
+
+button.titlebutton:backdrop {
+    color: @fg_disabled;
+}
+
+/* --- Check / Radio: GTK3 desenha o tique nativamente (cor = color) --- */
+
+menuitem check,
+menuitem radio {
+    margin-right: 6px;
+}
+
+/* --- Setas ------------------------------------------------- */
+
+arrow {
+    min-width: 16px;
+    min-height: 16px;
+    color: @fg_dim;
+    -gtk-icon-source: -gtk-icontheme("pan-down-symbolic");
+}
+
+arrow.up    { -gtk-icon-source: -gtk-icontheme("pan-up-symbolic"); }
+arrow.down  { -gtk-icon-source: -gtk-icontheme("pan-down-symbolic"); }
+arrow.left  { -gtk-icon-source: -gtk-icontheme("pan-start-symbolic"); }
+arrow.right { -gtk-icon-source: -gtk-icontheme("pan-end-symbolic"); }
+
+button:hover arrow {
+    color: @accent_color;
+}
+
+combobox button.combo {
+    padding: 5px 10px 5px 14px;
+}
+
+combobox arrow {
+    margin-left: 4px;
+}
+
+combobox entry + button.combo {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+combobox cellview {
+    color: inherit;
+}
+
+/* --- Abas: pílulas ----------------------------------------- */
+
+notebook {
+    background-color: transparent;
+    border: none;
+}
+
+notebook > header {
+    padding: 8px 10px 0 10px;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+notebook > header > tabs > tab {
+    min-height: 24px;
+    min-width: 40px;
+    margin: 0 3px 6px 3px;
+    padding: 5px 16px;
+
+    color: @fg_muted;
+    font-weight: 600;
+    background-color: rgba(27, 41, 64, 0.50);
+    background-image: none;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    box-shadow: none;
+
+    transition: background-color 160ms ease,
+                color 160ms ease,
+                border-color 160ms ease;
+}
+
+notebook > header > tabs > tab:hover {
+    color: @fg_color;
+    background-color: rgba(56, 201, 232, 0.12);
+    border-color: rgba(56, 201, 232, 0.35);
+}
+
+notebook > header > tabs > tab:checked {
+    color: @bianco;
+    background-color: #2A2347;
+    background-image: linear-gradient(to bottom,
+                                      rgba(255, 255, 255, 0.07),
+                                      rgba(255, 255, 255, 0.0));
+    border-color: rgba(140, 130, 255, 0.70);
+    box-shadow: inset 0 -2px 0 @accent_pink,
+                0 0 14px rgba(140, 130, 255, 0.20);
+}
+
+notebook > header > tabs > tab button.flat {
+    min-width: 18px;
+    min-height: 18px;
+    padding: 0;
+    margin: 0 -4px 0 6px;
+    border-radius: 999px;
+}
+
+notebook > header > tabs > tab button.flat:hover {
+    color: @bianco;
+    background-color: @rosso;
+}
+
+notebook > header > tabs > arrow {
+    margin: 0 2px;
+}
+
+notebook > stack {
+    margin: 8px 8px 8px 8px;
+    padding: 5px;
+    background-color: @bg_color;
+    border: 1px solid @line;
+    border-radius: 16px;
+}
+
+/* --- Menubar e menus --------------------------------------- */
+
+menubar,
+.menubar {
+    padding: 2px 8px;
+    color: @fg_color;
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+
+menubar > menuitem {
+    min-height: 22px;
+    padding: 4px 12px;
+    margin: 2px 1px;
+    border-radius: 10px;
+    color: @fg_dim;
+    font-weight: 600;
+}
+
+menubar > menuitem:hover {
+    color: @bianco;
+    background-color: rgba(56, 201, 232, 0.14);
+}
+
+menu,
+.menu,
+.context-menu {
+    margin: 4px;
+    padding: 6px;
+    color: @fg_color;
+    background-color: @bg_elevated;
+    background-image: none;
+    border: 1px solid rgba(143, 178, 215, 0.30);
+    border-radius: 14px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.50);
+}
+
+menu > arrow,
+.menu > arrow {
+    min-height: 16px;
+    border-radius: 8px;
+    background-color: transparent;
+}
+
+menuitem {
+    min-height: 24px;
+    padding: 5px 10px;
+    border-radius: 9px;
+    color: @fg_color;
+    background-color: transparent;
+    transition: background-color 120ms ease;
+}
+
+menuitem:hover {
+    color: @bianco;
+    background-color: rgba(140, 130, 255, 0.30);
+}
+
+menuitem:disabled {
+    color: @fg_disabled;
+}
+
+menuitem arrow {
+    min-width: 16px;
+    -gtk-icon-source: -gtk-icontheme("pan-end-symbolic");
+    margin-left: 12px;
+}
+
+menuitem accelerator {
+    color: @fg_muted;
+    margin-left: 20px;
+}
+
+menuitem label {
+    color: inherit;
+}
+
+menu separator,
+.menu separator {
+    margin: 4px 6px;
+    background-color: @line;
+}
+
+/* --- Popover ----------------------------------------------- */
+
+popover,
+popover.background {
+    padding: 6px;
+    color: @fg_color;
+    background-color: @bg_elevated;
+    background-image: none;
+    border: 1px solid rgba(143, 178, 215, 0.30);
+    border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.50);
+}
+
+popover.background > box > separator,
+popover separator {
+    margin: 4px 6px;
+}
+
+modelbutton {
+    min-height: 26px;
+    padding: 4px 12px;
+    color: @fg_color;
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    border-radius: 9px;
+    box-shadow: none;
+}
+
+modelbutton:hover {
+    color: @bianco;
+    background-color: rgba(140, 130, 255, 0.30);
+}
+
+modelbutton:active,
+modelbutton:checked {
+    background-color: rgba(241, 125, 189, 0.30);
+}
+
+modelbutton:disabled {
+    color: @fg_disabled;
+}
+
+modelbutton arrow.left,
+modelbutton arrow.right {
+    min-width: 16px;
+}
+
+
+
+
+
+
+
+
+/* --- Listas e árvores -------------------------------------- */
+
+treeview.view {
+    color: @fg_color;
+    background-color: @bg_color;
+    border-color: transparent;
+}
+
+
+treeview.view:hover {
+    background-color: rgba(56, 201, 232, 0.08);
+}
+
+
+treeview.view:selected,
+treeview.view:selected:focus {
+    color: #F4F8FC;
+
+    background-color: #244B63;
+    background-image: linear-gradient(
+        115deg,
+        #263B56 0%,
+        #2B4E69 30%,
+        #30677F 58%,
+        #28566F 82%,
+        #203B56 100%
+    );
+
+    border: 1px solid #42677F;
+    border-bottom: 1px solid #24566B;
+    border-radius: 5px;
+
+    box-shadow:
+        inset 0 1px 0 rgba(244,248,252,0.12),
+        inset 0 -1px 0 rgba(56,201,232,0.16);
+}
+
+treeview.view:selected:hover {
+    color: #FFFFFF;
+
+    background-color: #315D78;
+    background-image: linear-gradient(
+        115deg,
+        #304A67 0%,
+        #365D7A 30%,
+        #3A7892 58%,
+        #306580 82%,
+        #274963 100%
+    );
+}
+
+treeview.view:disabled {
+    color: @fg_disabled;
+}
+
+treeview.view:drop(active) {
+    border-color: @accent_pink;
+    box-shadow: inset 0 0 0 2px rgba(241, 125, 189, 0.60);
+}
+
+treeview.view.expander {
+    min-width: 16px;
+    min-height: 16px;
+    color: @fg_muted;
+    -gtk-icon-source: -gtk-icontheme("pan-end-symbolic");
+}
+
+treeview.view.expander:checked {
+    color: @accent_color;
+    -gtk-icon-source: -gtk-icontheme("pan-down-symbolic");
+}
+
+treeview.view.expander:hover {
+    color: @accent_pink;
+}
+
+treeview.view.separator {
+    min-height: 2px;
+    color: @line;
+}
+
+/* --- Seleção por arraste: Rubberband ----------------------- */
+treeview.view.rubberband,
+rubberband {
+    border: 1px solid @accent_color;
+    background-color: rgba(56, 201, 232, 0.16);
+}
+rubberband,
+.rubberband {
+    background-color: rgba(140, 130, 255, 0.18);
+    border: 1px solid rgba(140, 130, 255, 0.85);
+    border-radius: 4px;
+
+    box-shadow:
+        inset 0 0 0 1px rgba(140, 130, 255, 0.12),
+        0 0 8px rgba(140, 130, 255, 0.18);
+}
+
+/* --- Cabeçalhos da árvore ---------------------------------- */
+
+treeview.view header button {
+    min-height: 22px;
+    padding: 5px 10px;
+    color: @fg_dim;
+    font-weight: 700;
+    background-color: @bg_surface;
+    background-image: linear-gradient(
+        180deg,
+        #253752,
+        #1B2940
+    );
+    border: none;
+    border-bottom: 1px solid @line_strong;
+    border-right: 1px solid @line;
+    border-radius: 0;
+    box-shadow: inset 0 1px 0 rgba(251,247,242,0.035);
+}
+
+treeview.view header button:last-child {
+    border-right: none;
+}
+
+treeview.view header button:hover {
+    color: @accent_light;
+    background-color: @bg_elevated;
+    background-image: linear-gradient(
+        180deg,
+        #304B68,
+        #253752
+    );
+}
+
+treeview.view header button:active {
+    color: @bianco;
+    box-shadow: inset 0 -2px 0 @accent_color;
+}
+
+treeview.view header button:disabled {
+    color: @fg_disabled;
+}
+
+/* --- Listas ------------------------------------------------ */
+
+list,
+.list {
+    color: @fg_color;
+    background-color: transparent;
+}
+
+row {
+    min-height: 24px;
+    padding: 2px;
+    color: @fg_color;
+    background-color: transparent;
+    border-radius: 10px;
+    transition: background-color 120ms ease;
+}
+
+row:hover {
+    background-color: rgba(56, 201, 232, 0.09);
+}
+
+row:selected,
+row:selected:focus {
+    color: @bianco;
+    background-color: #315775;
+    background-image: linear-gradient(
+        115deg,
+        #51466F 0%,
+        #465D83 30%,
+        #34718D 58%,
+        #28536F 82%,
+        #203B56 100%
+    );
+    box-shadow:
+        inset 0 1px 0 rgba(251,247,242,0.10),
+        inset 0 -1px 0 rgba(56,201,232,0.12);
+}
+
+row:selected:hover {
+    background-color: #3B6684;
+    background-image: linear-gradient(
+        115deg,
+        #65517F 0%,
+        #526B94 30%,
+        #3C829F 58%,
+        #30617F 82%,
+        #264863 100%
+    );
+}
+
+row:disabled {
+    color: @fg_disabled;
+}
+
+row.activatable:active {
+    background-color: rgba(56, 201, 232, 0.18);
+}
+
+/* Visualização de ícones */
+
+iconview:selected,
+iconview:selected:focus {
+    color: @bianco;
+    background-color: #315775;
+    background-image: linear-gradient(
+        115deg,
+        #51466F 0%,
+        #465D83 30%,
+        #34718D 58%,
+        #28536F 82%,
+        #203B56 100%
+    );
+    border-radius: 6px;
+    box-shadow:
+        inset 0 1px 0 rgba(251,247,242,0.10),
+        inset 0 -1px 0 rgba(56,201,232,0.12);
+}
+
+.view:selected,
+.view:selected:focus {
+    color: @bianco;
+    background-color: #315775;
+}
+
+iconview:hover {
+    background-color: rgba(56, 201, 232, 0.08);
+}
+
+iconview:drop(active) {
+    box-shadow: none;
+    border-color: @accent_pink;
+}
+
+/* --- Sidebars ----------------no salvar------------------------------ */
+
+.sidebar,
+placessidebar {
+    color: @fg_color;
+    background-color: @bg_color;
+    border: none;
+}
+
+.sidebar:dir(ltr),
+placessidebar:dir(ltr) {
+    border-right: 1px solid @line;
+}
+
+.sidebar:dir(rtl),
+placessidebar:dir(rtl) {
+    border-left: 1px solid @line;
+}
+
+.sidebar row,
+placessidebar row,
+placessidebar row.sidebar-row {
+    min-height: 28px;
+    margin: 2px 8px;
+    padding: 3px 8px;
+    border-radius: 12px;
+    border: none;
+    color: @fg_dim;
+}
+
+.sidebar row:hover,
+placessidebar row.sidebar-row:hover {
+    color: @bianco;
+    background-color: rgba(56, 201, 232, 0.12);
+}
+
+.sidebar row:selected,
+placessidebar row.sidebar-row:selected {
+    color: @bianco;
+    background-color: rgba(140, 130, 255, 0.30);
+    background-image: linear-gradient(to right,
+                                      rgba(241, 125, 189, 0.24),
+                                      rgba(140, 130, 255, 0.0));
+    box-shadow: inset 3px 0 0 @accent_pink;
+}
+
+placessidebar row.sidebar-row.sidebar-placeholder-row {
+    background-color: @accent_pink;
+    min-height: 2px;
+    padding: 0;
+}
+
+placessidebar row.sidebar-row.sidebar-new-bookmark-row {
+    color: @accent_color;
+}
+
+placessidebar row.sidebar-row:drop(active) {
+    box-shadow: inset 0 0 0 2px @accent_pink;
+}
+
+placessidebar row.sidebar-row .sidebar-icon {
+    color: @fg_dim;
+    margin-right: 8px;
+}
+
+placessidebar row.sidebar-row:selected .sidebar-icon {
+    color: @accent_pink;
+}
+
+placessidebar row.sidebar-row label.sidebar-label {
+    color: inherit;
+}
+
+placessidebar .sidebar-button {
+    min-width: 20px;
+    min-height: 20px;
+    padding: 0;
+    border-radius: 999px;
+}
+
+stacksidebar row {
+    min-height: 34px;
+}
+
+
+
+
+/* --- Diálogos ---------------------------------------------- */
+
+messagedialog.background,
+dialog.background {
+    color: @fg_color;
+}
+
+/* o fundo vem da "decoration" (arredondada); o nó da janela fica transparente */
+messagedialog.background.csd,
+messagedialog.csd {
+    background-color: transparent;
+}
+
+/* Botões do diálogo: independentes, não colados */
+messagedialog.background buttonbox.linked > button.text-button,
+messagedialog.background .dialog-action-area.linked > button.text-button {
+    margin: 0 4px;
+    border-width: 1px;
+    border-radius: 12px;
+}
+
+messagedialog .dialog-action-area,
+dialog .dialog-action-area,
+.dialog-action-area {
+    padding: 8px;
+}
+
+messagedialog .dialog-action-box,
+dialog .dialog-action-box {
+    margin: 6px;
+}
+
+messagedialog .dialog-vbox > box,
+dialog > box {
+    background-color: transparent;
+}
+
+messagedialog.csd .dialog-action-area button,
+dialog.csd .dialog-action-area button {
+    margin: 4px;
+}
+
+/* --- Seletor de arquivos ----------------------------------- */
+
+filechooser,
+filechooser .dialog-vbox {
+    color: @fg_color;
+}
+
+filechooser .path-bar button.text-button,
+filechooser .path-bar button.image-button {
+    padding: 4px 12px;
+}
+
+filechooser .path-bar button:checked {
+    color: @bianco;
+}
+
+filechooser .search-bar {
+    background-color: @bg_surface;
+    border-bottom: 1px solid @line;
+}
+
+filechooser #pathbarbox {
+    background-color: transparent;
+    border: none;
+    padding: 6px 8px;
+}
+
+filechooser actionbar {
+    background-color: @bg_surface;
+}
+
+/* --- Seletor de cores / emoji ------------------------------ */
+
+colorswatch {
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+
+colorswatch:hover {
+    box-shadow: 0 0 0 2px @accent_color;
+}
+
+colorswatch:selected {
+    box-shadow: 0 0 0 2px @accent_pink;
+}
+
+/* --- Toolbar ----------------------------------------------- */
+
+toolbar,
+.toolbar,
+.inline-toolbar {
+    padding: 4px;
+    background-color: transparent;
+    border: none;
+}
+
+toolbar button,
+.toolbar button {
+    padding: 5px 10px;
+}
+
+/* Reflexos de acabamento */
+@define-color edge_light  rgba(220, 231, 248, 0.12);
+@define-color edge_violet rgba(140, 130, 255, 0.24);
+
+
+/* Sidebar GTK global */
+.sidebar {
+    margin: 8px;
+    padding: 5px;
+
+    background-color: @bg_color;
+    border: 1px solid @line;
+    border-radius: 16px;
+
+    box-shadow:
+        0 5px 14px rgba(3, 7, 16, 0.48),
+        0 2px 6px rgba(140, 130, 255, 0.12),
+        inset 0 1px 0 @edge_light;
+
+}
+
+/* Exceção: sidebar dos diálogos de arquivos */
+filechooser .sidebar {
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+
