@@ -88,7 +88,7 @@ A junção de todas essas referências, cada uma contribuindo de uma maneira dif
   <img src="Captura/2026-12-15T12:32:25,833856293-03:00.png" width="100%" alt="Rofi">
 </p>
 
-## GTK3 e GTK4
+## GTK3 e GTK4 1.0
 
 <p align="center">
   <!-- ADICIONE AQUI OS PREVIEWS -->
@@ -98,6 +98,53 @@ A junção de todas essas referências, cada uma contribuindo de uma maneira dif
   <img src="Captura/copiar.jpg" width="45%" alt="carregando">
 
 </p>
+
+
+-
+-
+-
+-
+-
+
+## GTK3 e GTK4 2.0!  Novo tema arredondado.
+
+<p align="center">
+
+  <img src="Captura/Redondo.png" width="100%" alt="Redondo">
+    <img src="Captura/opcoes.jpg" width="100%" alt="opções">
+
+</p>
+
+## Nos novos temas a duas opções de seleção, nos temas GRADIENT2 e GRADIENT3, com um leve gradiente.
+<p align="center">
+
+   <img src="Captura/Gradiente2.png" width="100%" alt="marcador">
+
+
+
+
+</p>
+
+## Caso queira o padrão é só usar as versões sem GRADIENT2_N e GRADIENT3_N.
+
+<p align="center">
+
+   <img src="Captura/marca.png" width="100%" alt="marcador">
+
+
+
+
+</p>
+
+
+
+
+-
+-
+-
+-
+-
+
 
 ## Foot, Dunst, Swaylock e Gnome Text Editor
 
@@ -278,14 +325,56 @@ set $term foot
 bindsym $mod+Return exec $term
 ```
 
-## 7. GTK3 e GTK4
+# 7. GTK3 e GTK4
 
-Os temas estão em `themes/TESTAROSSA_NIGHT_DRIVE/`.
+Os temas estão em `themes/`.
 
-Estrutura:
+
+Escolha seu tema
+
+Antes de instalar, escolha uma das versões disponíveis:
 
 ```text
-TESTAROSSA_NIGHT_DRIVE/
+
+TESTAROSSA_NIGHT_DRIVE_GLASS
+TESTAROSSA_NIGHT_DRIVE
+TESTAROSSA_NIGHT_DRIVE_AMBER
+TESTAROSSA_NIGHT_DRIVE_CELESTE
+TESTAROSSA_NIGHT_DRIVE_CIANO
+TESTAROSSA_NIGHT_DRIVE_CORAL
+TESTAROSSA_NIGHT_DRIVE_Dark
+TESTAROSSA_NIGHT_DRIVE_GRADIENT
+TESTAROSSA_NIGHT_DRIVE_GRADIENT2
+TESTAROSSA_NIGHT_DRIVE_GRADIENT2_N
+TESTAROSSA_NIGHT_DRIVE_GRADIENT3
+TESTAROSSA_NIGHT_DRIVE_GRADIENT3_N
+TESTAROSSA_NIGHT_DRIVE_ORIGIN
+TESTAROSSA_NIGHT_DRIVE_PINK
+TESTAROSSA_NIGHT_DRIVE_ROSSO
+TESTAROSSA_NIGHT_DRIVE_ROSSO_ESC
+TESTAROSSA_NIGHT_DRIVE_VERDE
+TESTAROSSA_NIGHT_DRIVE_VIOLETA
+```
+
+# GTK3
+
+Depois de escolher o tema, copie sua pasta para ~/.themes/.
+
+Exemplo: para instalar TESTAROSSA_NIGHT_DRIVE_GRADIENT:
+
+```bash
+mkdir -p ~/.themes
+cp -r themes/TESTAROSSA_NIGHT_DRIVE_GRADIENT ~/.themes/
+```
+
+
+Substitua TESTAROSSA_NIGHT_DRIVE_GRADIENT pelo nome exato da versão escolhida.
+
+Os arquivos GTK4 estão incluídos na pasta de cada tema:
+
+```text
+
+TESTAROSSA_NIGHT_DRIVE_GRADIENT/
 ├── gtk-3.0/
 │   └── gtk.css
 ├── gtk-4.0/
@@ -294,14 +383,8 @@ TESTAROSSA_NIGHT_DRIVE/
 └── index.theme
 ```
 
-### GTK3
 
-Copie a pasta do tema para `~/.themes/`:
-
-```bash
-mkdir -p ~/.themes
-cp -r themes/TESTAROSSA_NIGHT_DRIVE ~/.themes/
-```
+A estrutura GTK4 acompanha a versão escolhida. Não é necessário modificar os arquivos manualmente.
 
 ### GTK4
 
@@ -310,8 +393,8 @@ Além da instalação em `~/.themes`, copie os arquivos GTK4 para o diretório d
 ```bash
 mkdir -p ~/.config/gtk-4.0
 
-cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk.css ~/.config/gtk-4.0/
-cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk-dark.css ~/.config/gtk-4.0/
+cp themes/TESTAROSSA_NIGHT_DRIVE_GRADIENT/gtk-4.0/gtk.css ~/.config/gtk-4.0/
+cp themes/TESTAROSSA_NIGHT_DRIVE_GRADIENT/gtk-4.0/gtk-dark.css ~/.config/gtk-4.0/
 ```
 
 ## 8. Dunst
@@ -487,7 +570,24 @@ linux-Noctiluca/
 │       └── style.css
 │
 ├── themes/
-│   └── TESTAROSSA_NIGHT_DRIVE/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GLASS/
+│   ├── TESTAROSSA_NIGHT_DRIVE/
+│   ├── TESTAROSSA_NIGHT_DRIVE_AMBER/
+│   ├── TESTAROSSA_NIGHT_DRIVE_CELESTE/
+│   ├── TESTAROSSA_NIGHT_DRIVE_CIANO/
+│   ├── TESTAROSSA_NIGHT_DRIVE_CORAL/
+│   ├── TESTAROSSA_NIGHT_DRIVE_Dark/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT2/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT2_N/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT3/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT3_N/
+│   ├── TESTAROSSA_NIGHT_DRIVE_ORIGIN/
+│   ├── TESTAROSSA_NIGHT_DRIVE_PINK/
+│   ├── TESTAROSSA_NIGHT_DRIVE_ROSSO/
+│   ├── TESTAROSSA_NIGHT_DRIVE_ROSSO_ESC/
+│   ├── TESTAROSSA_NIGHT_DRIVE_VERDE/
+│   └── TESTAROSSA_NIGHT_DRIVE_VIOLETA/
 │       ├── gtk-3.0/
 │       │   └── gtk.css
 │       ├── gtk-4.0/
@@ -517,6 +617,7 @@ linux-Noctiluca/
 │               └── testarossa-night-drive.xml
 │
 ├── LICENSE
+└── README.md
 └── README.md
 ```
 
@@ -619,6 +720,41 @@ The combination of all these references, each contributing something different, 
   <img src="Captura/copiar.jpg" width="45%" alt="carregando">
 
 </p>
+
+-
+-
+-
+-
+-
+
+## GTK3 e GTK4 2.0!  New Rounded Theme.
+
+<p align="center">
+
+  <img src="Captura/Redondo.png" width="100%" alt="Redondo">
+      <img src="Captura/opcoes.jpg" width="100%" alt="opções">
+
+
+</p>
+
+## The new themes offer two selection options: GRADIENT2 and GRADIENT3, featuring a subtle gradient.
+
+<p align="center">
+<img src="Captura/Gradiente2.png" width="100%" alt="Gradient marker">
+</p>
+
+# To use the default style, simply choose the versions without GRADIENT2_N or GRADIENT3_N.
+
+<p align="center">
+<img src="Captura/marca.png" width="100%" alt="Default marker">
+</p>
+
+-
+-
+-
+-
+-
+
 
 ## Foot, Dunst, Swaylock and Gnome Text Editor
 
@@ -798,14 +934,54 @@ set $term foot
 bindsym $mod+Return exec $term
 ```
 
-## 7. GTK3 and GTK4
+# 7. GTK3 and GTK4
 
-The GTK themes are located in `themes/TESTAROSSA_NIGHT_DRIVE/`.
+The themes are located in the `themes/` directory.
 
-Directory structure:
+Choose your theme
+
+Before installing, choose one of the available versions:
 
 ```text
-TESTAROSSA_NIGHT_DRIVE/
+
+TESTAROSSA_NIGHT_DRIVE_GLASS
+TESTAROSSA_NIGHT_DRIVE
+TESTAROSSA_NIGHT_DRIVE_AMBER
+TESTAROSSA_NIGHT_DRIVE_CELESTE
+TESTAROSSA_NIGHT_DRIVE_CIANO
+TESTAROSSA_NIGHT_DRIVE_CORAL
+TESTAROSSA_NIGHT_DRIVE_Dark
+TESTAROSSA_NIGHT_DRIVE_GRADIENT
+TESTAROSSA_NIGHT_DRIVE_GRADIENT2
+TESTAROSSA_NIGHT_DRIVE_GRADIENT2_N
+TESTAROSSA_NIGHT_DRIVE_GRADIENT3
+TESTAROSSA_NIGHT_DRIVE_GRADIENT3_N
+TESTAROSSA_NIGHT_DRIVE_ORIGIN
+TESTAROSSA_NIGHT_DRIVE_PINK
+TESTAROSSA_NIGHT_DRIVE_ROSSO
+TESTAROSSA_NIGHT_DRIVE_ROSSO_ESC
+TESTAROSSA_NIGHT_DRIVE_VERDE
+TESTAROSSA_NIGHT_DRIVE_VIOLETA
+```
+# GTK3
+
+After choosing your theme, copy its folder to ~/.themes/.
+
+Example: to install TESTAROSSA_NIGHT_DRIVE_GRADIENT:
+
+```bash
+mkdir -p ~/.themes
+cp -r themes/TESTAROSSA_NIGHT_DRIVE_GRADIENT ~/.themes/
+```
+
+Replace TESTAROSSA_NIGHT_DRIVE_GRADIENT with the exact name of your chosen version.
+
+GTK4
+
+The GTK4 files are included in each theme's folder:
+
+```text
+TESTAROSSA_NIGHT_DRIVE_GRADIENT/
 ├── gtk-3.0/
 │   └── gtk.css
 ├── gtk-4.0/
@@ -814,14 +990,7 @@ TESTAROSSA_NIGHT_DRIVE/
 └── index.theme
 ```
 
-### GTK3
-
-Copy the theme directory to `~/.themes/`:
-
-```bash
-mkdir -p ~/.themes
-cp -r themes/TESTAROSSA_NIGHT_DRIVE ~/.themes/
-```
+The GTK4 structure is included with each theme version. No manual file modifications are required.
 
 ### GTK4
 
@@ -830,8 +999,8 @@ In addition to installing the theme in `~/.themes`, copy the GTK4 files to the u
 ```bash
 mkdir -p ~/.config/gtk-4.0
 
-cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk.css ~/.config/gtk-4.0/
-cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk-dark.css ~/.config/gtk-4.0/
+cp themes/TESTAROSSA_NIGHT_DRIVE_GRADIENT/gtk-4.0/gtk.css ~/.config/gtk-4.0/
+cp themes/TESTAROSSA_NIGHT_DRIVE_GRADIENT/gtk-4.0/gtk-dark.css ~/.config/gtk-4.0/
 ```
 
 ## 8. Dunst
@@ -1004,7 +1173,24 @@ linux-Noctiluca/
 │       └── style.css
 │
 ├── themes/
-│   └── TESTAROSSA_NIGHT_DRIVE/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GLASS/
+│   ├── TESTAROSSA_NIGHT_DRIVE/
+│   ├── TESTAROSSA_NIGHT_DRIVE_AMBER/
+│   ├── TESTAROSSA_NIGHT_DRIVE_CELESTE/
+│   ├── TESTAROSSA_NIGHT_DRIVE_CIANO/
+│   ├── TESTAROSSA_NIGHT_DRIVE_CORAL/
+│   ├── TESTAROSSA_NIGHT_DRIVE_Dark/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT2/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT2_N/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT3/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT3_N/
+│   ├── TESTAROSSA_NIGHT_DRIVE_ORIGIN/
+│   ├── TESTAROSSA_NIGHT_DRIVE_PINK/
+│   ├── TESTAROSSA_NIGHT_DRIVE_ROSSO/
+│   ├── TESTAROSSA_NIGHT_DRIVE_ROSSO_ESC/
+│   ├── TESTAROSSA_NIGHT_DRIVE_VERDE/
+│   └── TESTAROSSA_NIGHT_DRIVE_VIOLETA/
 │       ├── gtk-3.0/
 │       │   └── gtk.css
 │       ├── gtk-4.0/
@@ -1154,6 +1340,41 @@ La combinación de todas estas referencias, cada una aportando algo diferente, t
 
 
 </p>
+
+
+-
+-
+-
+-
+-
+
+## GTK3 e GTK4 2.0!  Nuevo tema redondeado.
+
+<p align="center">
+
+  <img src="Captura/Redondo.png" width="100%" alt="Redondo">
+    <img src="Captura/opcoes.jpg" width="100%" alt="opções">
+
+</p>
+
+## Los nuevos temas ofrecen dos opciones de selección: GRADIENT2 y GRADIENT3, con un sutil degradado.
+
+<p align="center">
+<img src="Captura/Gradiente2.png" width="100%" alt="Indicador de degradado">
+</p>
+
+#  Si prefieres el estilo predeterminado, simplemente utiliza las versiones sin GRADIENT2_N ni GRADIENT3_N.
+
+<p align="center">
+<img src="Captura/marca.png" width="100%" alt="Indicador predeterminado">
+</p>
+
+-
+-
+-
+-
+-
+
 
 ## SDDM
 
@@ -1319,14 +1540,56 @@ set $term foot
 bindsym $mod+Return exec $term
 ```
 
-## 7. GTK3 y GTK4
+# 7. GTK3 y GTK4
 
-Los temas se encuentran en `themes/TESTAROSSA_NIGHT_DRIVE/`.
+Los temas se encuentran en el directorio `themes/`.
 
-Estructura:
+Elige tu tema
+
+Antes de instalar, elige una de las versiones disponibles:
+
 
 ```text
-TESTAROSSA_NIGHT_DRIVE/
+
+TESTAROSSA_NIGHT_DRIVE_GLASS
+TESTAROSSA_NIGHT_DRIVE
+TESTAROSSA_NIGHT_DRIVE_AMBER
+TESTAROSSA_NIGHT_DRIVE_CELESTE
+TESTAROSSA_NIGHT_DRIVE_CIANO
+TESTAROSSA_NIGHT_DRIVE_CORAL
+TESTAROSSA_NIGHT_DRIVE_Dark
+TESTAROSSA_NIGHT_DRIVE_GRADIENT
+TESTAROSSA_NIGHT_DRIVE_GRADIENT2
+TESTAROSSA_NIGHT_DRIVE_GRADIENT2_N
+TESTAROSSA_NIGHT_DRIVE_GRADIENT3
+TESTAROSSA_NIGHT_DRIVE_GRADIENT3_N
+TESTAROSSA_NIGHT_DRIVE_ORIGIN
+TESTAROSSA_NIGHT_DRIVE_PINK
+TESTAROSSA_NIGHT_DRIVE_ROSSO
+TESTAROSSA_NIGHT_DRIVE_ROSSO_ESC
+TESTAROSSA_NIGHT_DRIVE_VERDE
+TESTAROSSA_NIGHT_DRIVE_VIOLETA
+```
+
+# GTK3
+
+Después de elegir tu tema, copia su carpeta a ~/.themes/.
+
+Ejemplo: para instalar TESTAROSSA_NIGHT_DRIVE_GRADIENT:
+
+```bash
+mkdir -p ~/.themes
+cp -r themes/TESTAROSSA_NIGHT_DRIVE_GRADIENT ~/.themes/
+```
+
+Sustituye TESTAROSSA_NIGHT_DRIVE_GRADIENT por el nombre exacto de la versión elegida.
+
+GTK4
+
+Los archivos GTK4 están incluidos en la carpeta de cada tema:
+
+```text
+TESTAROSSA_NIGHT_DRIVE_GRADIENT/
 ├── gtk-3.0/
 │   └── gtk.css
 ├── gtk-4.0/
@@ -1335,14 +1598,7 @@ TESTAROSSA_NIGHT_DRIVE/
 └── index.theme
 ```
 
-### GTK3
-
-Copia la carpeta del tema a `~/.themes/`:
-
-```bash
-mkdir -p ~/.themes
-cp -r themes/TESTAROSSA_NIGHT_DRIVE ~/.themes/
-```
+La estructura GTK4 está incluida en cada versión del tema. No es necesario modificar los archivos manualmente.
 
 ### GTK4
 
@@ -1351,8 +1607,8 @@ Además de instalar el tema en `~/.themes`, copia los archivos GTK4 al directori
 ```bash
 mkdir -p ~/.config/gtk-4.0
 
-cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk.css ~/.config/gtk-4.0/
-cp themes/TESTAROSSA_NIGHT_DRIVE/gtk-4.0/gtk-dark.css ~/.config/gtk-4.0/
+cp themes/TESTAROSSA_NIGHT_DRIVE_GRADIENTgtk-4.0/gtk.css ~/.config/gtk-4.0/
+cp themes/TESTAROSSA_NIGHT_DRIVE_GRADIENT/gtk-4.0/gtk-dark.css ~/.config/gtk-4.0/
 ```
 
 ## 8. Dunst
@@ -1527,7 +1783,24 @@ linux-Noctiluca/
 │       └── style.css
 │
 ├── themes/
-│   └── TESTAROSSA_NIGHT_DRIVE/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GLASS/
+│   ├── TESTAROSSA_NIGHT_DRIVE/
+│   ├── TESTAROSSA_NIGHT_DRIVE_AMBER/
+│   ├── TESTAROSSA_NIGHT_DRIVE_CELESTE/
+│   ├── TESTAROSSA_NIGHT_DRIVE_CIANO/
+│   ├── TESTAROSSA_NIGHT_DRIVE_CORAL/
+│   ├── TESTAROSSA_NIGHT_DRIVE_Dark/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT2/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT2_N/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT3/
+│   ├── TESTAROSSA_NIGHT_DRIVE_GRADIENT3_N/
+│   ├── TESTAROSSA_NIGHT_DRIVE_ORIGIN/
+│   ├── TESTAROSSA_NIGHT_DRIVE_PINK/
+│   ├── TESTAROSSA_NIGHT_DRIVE_ROSSO/
+│   ├── TESTAROSSA_NIGHT_DRIVE_ROSSO_ESC/
+│   ├── TESTAROSSA_NIGHT_DRIVE_VERDE/
+│   └── TESTAROSSA_NIGHT_DRIVE_VIOLETA/
 │       ├── gtk-3.0/
 │       │   └── gtk.css
 │       ├── gtk-4.0/
