@@ -533,7 +533,11 @@ O tema continuará instalado no diretório do usuário, mas o Flatpak perderá a
 
 
 
-OBS. Gosto de usar este tema com o pacote de ícones que achei no opendesktop, segue o link (Não tenho relação, todo crédito ao autor.): Tiberius Icons: https://www.opendesktop.org/p/2382895
+
+OBS. Gosto de usar este tema com o pacote de ícones no Origin que achei no opendesktop, segue o link (Não tenho relação, todo crédito ao autor.): Tiberius Icons: https://www.opendesktop.org/p/2382895
+
+Já nos novos temas arredondados gosto de usar o Sweet folders - Sweet-Blue-Filled -
+ https://www.opendesktop.org/p/1284047, que para os ícones de sistema precisa do Candy icons https://www.opendesktop.org/p/1305251/ (sem relação, créditos ao autor).
 
 
 
@@ -1138,8 +1142,15 @@ The theme will remain installed in the user's directory, but Flatpak will no lon
 ---
 
 
-P.S. I like using this theme with the icon pack I found on OpenDesktop. Here’s the link (I’m not affiliated with it; all credit goes to the author): Tiberius Icons: https://www.opendesktop.org/p/2382895
+NOTE: I like using this theme with the icon pack from Origin that I found on OpenDesktop. Here's the link (I'm not affiliated in any way; all credit goes to the author): Tiberius Icons: https://www.opendesktop.org/p/2382895
 
+For the newer rounded themes, I like using Sweet Folders – Sweet-Blue-Filled:
+https://www.opendesktop.org/p/1284047
+
+For the system icons, you'll also need the Candy Icons pack:
+https://www.opendesktop.org/p/1305251/
+
+(Again, no affiliation whatsoever. All credit goes to the respective authors.)
 
 ---
 ## Project Structure
@@ -1747,7 +1758,15 @@ El tema seguirá instalado en el directorio del usuario, pero Flatpak dejará de
 ---
 
 
-P. D. Me gusta usar este tema con el paquete de iconos que encontré en OpenDesktop. Aquí está el enlace (no tengo ninguna relación con el autor; todo el crédito es suyo): Tiberius Icons: https://www.opendesktop.org/p/2382895
+NOTA: Me gusta utilizar este tema con el paquete de iconos de Origin que encontré en OpenDesktop. Aquí dejo el enlace (no tengo ninguna relación con el autor; todo el crédito es suyo): Tiberius Icons: https://www.opendesktop.org/p/2382895
+
+Para los nuevos temas con esquinas redondeadas, me gusta utilizar Sweet Folders – Sweet-Blue-Filled:
+https://www.opendesktop.org/p/1284047
+
+Para los iconos del sistema, también se necesita el paquete Candy Icons:
+https://www.opendesktop.org/p/1305251/
+
+(De nuevo, no tengo ninguna relación con los autores. Todo el crédito es para ellos.)
 
 
 
